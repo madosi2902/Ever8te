@@ -3,3 +3,4 @@ media-site/v/
 media-site/manifest.json
 media-site/.netlify/
 videos/*.mp4
+carousels/out/
