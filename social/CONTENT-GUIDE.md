@@ -50,13 +50,13 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [ ] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“.
 - [ ] **Schiedsrichter:** Der Umpire im Hochstuhl trinkt heimlich mit. „Challenge!“ wird mit dem Shaker gemacht.
 - [ ] **Ballkinder-Staffel:** Die Ballkinder reichen den Shaker im Formel-1-Boxenstopp-Tempo.
-- [ ] **Matchball abwehren:** 9 abgewehrte Matchbälle, die Anzeige zählt hoch, „KEIN ENDE IN SICHT.“
+- [x] **Matchball abwehren:** 9 abgewehrte Matchbälle, die Anzeige zählt hoch, „KEIN ENDE IN SICHT.“
 - [ ] **Regenunterbrechung:** Alle warten, sie macht in der Pause Seilspringen mit dem Shaker im Takt.
 - [ ] **Saitenriss:** Die Saite reißt, sie wechselt Schläger und Shaker im gleichen Move.
 - [x] **Der Gegner, der ewig den Ball tippt:** 47-mal Ball tippen vor dem Aufschlag. Sie trinkt in Ruhe aus.
