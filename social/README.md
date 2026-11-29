@@ -28,6 +28,14 @@ cd social
 
 Benötigt werden `node` mit `playwright` (Chromium), `python3` mit `numpy` und `ffmpeg`.
 
+## Karussell bauen (Instagram 4:5)
+
+```bash
+./build-carousel.sh k01_seitenwechsel     # → carousels/out/k01_seitenwechsel/slide-1.png … + story.png (9:16)
+```
+
+Ein Karussell besteht aus `carousels/<name>/slides.js`. Beim Bauen wird es mit dem gemeinsamen Baukasten `engine/core.js` (Figuren, Shaker, Schläger, Plätze …) zusammengefügt. Vorlage mit Layout-Bausteinen (Rahmen, Überschrift, Fließtext mit pinken *Schlüsselwörtern*, Stoppuhr, Mini-Platz, Pfeile, Sprechblase): `k01_seitenwechsel`.
+
 ## Neuen Clip anlegen
 
 1. Den passenden Vorgänger als Vorlage kopieren:

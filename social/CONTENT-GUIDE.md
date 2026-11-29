@@ -1,11 +1,25 @@
 # EVER8TE Social: Content-Guide
 
-Dieser Leitfaden gilt für alle Clips, die für die EVER8TE-Accounts auf **TikTok** und **Instagram (Reels)** entstehen. Das gilt auch für die täglich automatisch erstellten Clips. Bitte vor jedem neuen Clip lesen.
+Dieser Leitfaden gilt für alle Inhalte (Clips und Karussells), die für die EVER8TE-Accounts auf **TikTok** und **Instagram** entstehen. Das gilt auch für die täglich automatisch erstellten Inhalte. Bitte vor jedem neuen Inhalt lesen.
 
 ## 1. Ziel und Rhythmus
 
-- **Täglich ein Clip** für TikTok und Instagram Reels, jeweils auf dem EVER8TE-Account.
-- **Jeder Clip hat mit Tennis zu tun** (Padel und andere Racket-Sportarten sind als Abwechslung okay) und zeigt **den Nutzen von EVER8TE** im Alltag auf dem Platz: lange Matches, Hitze, Turniertage, Training nach der Arbeit.
+- **Täglich ein Inhalt** für Instagram (Feed/Reel + Story) und TikTok, jeweils auf dem EVER8TE-Account.
+- **Follower sollen etwas mitnehmen:** Mindestens 4 von 7 Inhalten pro Woche sind **Lerninhalte** (Technik, Taktik, Regeln, Padel, Matchday-Organisation). Der Rest ist Unterhaltung. Details siehe Abschnitt 7.
+- **Wochenplan (Format nach Wochentag):**
+
+  | Tag | Format | Inhalt |
+  |---|---|---|
+  | Montag | **Karussell** (5–8 Folien) | Technik-Tipp |
+  | Dienstag | One-Line-Clip | Fun-Story |
+  | Mittwoch | **Lern-Clip** (One-Line-Erklärvideo) | Technik oder Taktik in Bewegung gezeigt |
+  | Donnerstag | **Karussell** | Regeln, Padel-Wissen oder Taktik |
+  | Freitag | One-Line-Clip | Fun-Story |
+  | Samstag | **Karussell** | Matchday & Organisation (Turniertasche, Seitenwechsel, Griffband, Aufwärmen) |
+  | Sonntag | One-Line-Clip | Fun-Story oder Quiz („Was ist hier falsch?“) |
+
+  Bei bestätigten Aktionen (siehe `posted.md`) darf ein Tag dafür getauscht werden.
+- **Jeder Inhalt hat mit Tennis zu tun** (Padel und andere Racket-Sportarten sind als Abwechslung okay) und zeigt **den Nutzen von EVER8TE** im Alltag auf dem Platz: lange Matches, Hitze, Turniertage, Training nach der Arbeit.
 - Humor steht im Vordergrund. Das Produkt ist der Wendepunkt der Geschichte, aber keine Werbetafel.
 - Kein Clip wird ohne Freigabe durch einen Menschen veröffentlicht. Er wird als Entwurf oder geplanter Post angelegt, und jemand gibt ihn frei.
 
@@ -84,3 +98,40 @@ Offene Ideen (abhaken, wenn verwendet):
 - 4–6 Hashtags: `#tennis` `#tennistiktok` bzw. `#padel` je nach Clip, dazu `#ever8te` und 1–2 themenbezogene.
 - Keine Wirkversprechen, auch nicht in der Caption (siehe Abschnitt 3).
 - Gesammelte Captions der bisherigen Clips: siehe `captions.md`.
+
+## 7. Lerninhalte (Karussells und Lern-Clips)
+
+**Ziel:** Ein Follower soll nach 20 Sekunden einen konkreten Tipp haben, den er beim nächsten Training ausprobieren kann. Das bringt Speichern und Teilen, die stärksten Signale für Reichweite.
+
+**Regeln:**
+- **Nur gesichertes Grundlagenwissen.** Technik und Taktik so, wie es Trainer-Grundausbildungen lehren (Split-Step, Kontinentalgriff, Cross spielen …). Regeln nur nach den **ITF-Tennisregeln** bzw. den offiziellen **Padel-Regeln (FIP)**, mit Angabe der Quelle auf der Folie. Im Zweifel weglassen.
+- **Keine Medizin und keine Ernährungsberatung.** Keine Aussagen zu Verletzungen, Krämpfen, Regeneration oder Gesundheit. Beim Aufwärmen etwa „bereitet dich aufs Match vor“, nicht „schützt vor Verletzungen“.
+- **EVER8TE kommt natürlich vor,** höchstens auf einer Folie und nur mit Fakten von ever8te.de: „35 g (2 gestrichene Messlöffel) in 525 ml Wasser“, „ideal vor, während und nach intensiven Trainingseinheiten und Matches“, „für 45 Minuten lockeres Einspielen reicht Wasser“, „eine Portion pro Stunde intensives Spiel“ (Match-Rechner), „Trink nach Durst zusätzlich Wasser“. Keine Wirkversprechen, siehe Abschnitt 3.
+- **Aufbau Karussell:** Folie 1 = Hook-Titel + „Speichern“-Hinweis · Folien 2 bis n−1 = je **ein** Gedanke (Überschrift + max. ~35 Wörter + Illustration) · Folie n = „Speichern. Teilen. Spielen.“ + Aufforderung + ever8te.de.
+- **Format Karussell:** 4:5, 1080×1350, gleicher Look wie die Clips (Papier, Linien, Pink nur für Schlüsselwörter). Vorlage: `carousels/k01_seitenwechsel/slides.js`, Bau mit `./build-carousel.sh <name>` (erzeugt auch die 9:16-Story-Grafik).
+- **Lern-Clip:** Wie ein Fun-Clip, aber die Pointe ist ein Tipp, z. B. „Split-Step: Zu früh – zu spät – genau richtig“, mit Zeitlupe, Pfeilen und Zählern. Am Ende 1 Satz Merksatz.
+- **Caption bei Lerninhalten:** Tipp kurz zusammenfassen, Frage an die Community („Welchen Fehler machst du am häufigsten?“), Aufforderung zum Speichern.
+
+**Lern-Backlog** (abhaken, wenn verwendet; K = Karussell, L = Lern-Clip):
+- [x] K · Seitenwechsel: 90 Sekunden richtig nutzen (`k01_seitenwechsel`, in der Warteschlange für Mo 30.11.)
+- [ ] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts)
+- [ ] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet
+- [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
+- [ ] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung
+- [ ] K · Aufschlag: Konstanter Ballwurf in 3 Schritten
+- [ ] K · Tiebreak-Regeln erklärt (Aufschlagwechsel 1-2-2, Seitenwechsel alle 6 Punkte, Sieg mit 7 und 2 Vorsprung)
+- [ ] K · Match-Tiebreak bis 10 (wann im Verein üblich, gleiche Regeln wie Tiebreak)
+- [ ] K · Ball auf der Linie: Wann ist er gut? (jede Berührung der Linie zählt als gut)
+- [ ] K · Let beim Aufschlag: Was gilt?
+- [ ] K · Padel: Die Glaswand als Freund (Ball an der Rückwand vorbeilassen)
+- [ ] K · Padel: Aufschlag-Regeln (unter Hüfthöhe, nach dem Aufprall, diagonal)
+- [ ] L · Padel: Bandeja vs. Smash (wann welcher Schlag)
+- [ ] K · Doppel: Wer nimmt den Ball durch die Mitte?
+- [ ] K · Griffband wechseln in 6 Schritten
+- [ ] K · Turniertasche: Die Checkliste
+- [ ] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen)
+- [ ] K · Trinken über ein langes Match planen (nur mit Fakten vom Match-Rechner auf ever8te.de)
+- [ ] L · Return: Position und erste Bewegung
+- [ ] K · Big Points: Routine zwischen zwei Punkten (Atmen, Saiten, Fokuswort)
+- [ ] K · Die ersten 3 Spiele: Den Gegner lesen (Vorhand/Rückhand, Netz, Tempo)
+- [ ] L · Quiz: „Was ist hier falsch?“ (z. B. Fußfehler beim Aufschlag)
