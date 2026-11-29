@@ -6,6 +6,12 @@
 |---|---|---|---|
 | Black Week | −10 % mit Code **Black10**; + 3 Overgrips gratis ab 1 Beutel; + 10 Overgrips gratis ab 2 Beuteln | Black Week 2026 (Enddatum unbekannt, nicht ohne Rückfrage nach dem 01.12.2026 verwenden) | ja, 25.11.2026 |
 
+## Warteschlange (fertige Inhalte, vor neuen bevorzugen)
+
+| Format | Inhalt | Für | Caption |
+|---|---|---|---|
+| Karussell | `k01_seitenwechsel` (fertig gebaut, nur `./build-carousel.sh k01_seitenwechsel` + Hochladen + Buffer) | nächster Karussell-Tag (Mo 30.11.2026) | Seitenwechsel = 90 Sekunden, die Matches entscheiden können. 🎾 So nutzt du sie: runterkommen, trinken, Plan machen, Reset. Speichern und deinem Doppelpartner schicken! 💗 Wie verbringst du deine Seitenwechsel? #tennis #tennistipps #tennistraining #matchday #ever8te |
+
 ## Bisherige Clips
 
 | Datum | Clip | Kanal (Reel/Story) | Status | Buffer-Post-IDs |

@@ -113,7 +113,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - **Caption bei Lerninhalten:** Tipp kurz zusammenfassen, Frage an die Community („Welchen Fehler machst du am häufigsten?“), Aufforderung zum Speichern.
 
 **Lern-Backlog** (abhaken, wenn verwendet; K = Karussell, L = Lern-Clip):
-- [x] K · Seitenwechsel: 90 Sekunden richtig nutzen (`k01_seitenwechsel`)
+- [x] K · Seitenwechsel: 90 Sekunden richtig nutzen (`k01_seitenwechsel`, in der Warteschlange für Mo 30.11.)
 - [ ] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts)
 - [ ] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet
 - [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
