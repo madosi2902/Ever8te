@@ -378,3 +378,12 @@ footer .legal a{color:inherit}
 .rv-list figcaption{display:flex;flex-direction:column;gap:2px}
 .reviews a{color:inherit;text-underline-offset:3px}
 @media (max-width:820px){.rv-list{grid-template-columns:minmax(0,1fr)}}
+
+/* Gratisversand-Leiste und Hinweis im Bestellbereich */
+.shipbar{background:var(--magenta);color:#fff;font-size:.875rem;font-weight:700;text-align:center}
+.shipbar p{margin:0;padding:7px 0;line-height:1.35}
+.shipbar strong{font-weight:800}
+.shiphint{flex-basis:100%;margin:0;font-weight:700;font-size:.95rem;color:var(--magenta)}
+.shiphint.done{color:var(--line)}
+.price-line .small b{color:var(--text)}
+@media (max-width:520px){.shipbar-x{display:none}}
