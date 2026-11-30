@@ -1,7 +1,7 @@
 {
  "common": {
   "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
+  "eyebrow": "Nur noch heute, 30.11.",
   "title": "Black Friday",
   "cta": "Jetzt sichern",
   "code": "BLACK10",
@@ -10,11 +10,11 @@
  "slides": [
   { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
     "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-47%", "brand": "Head · T-Shirt", "name": "SBN Limited<br>Edition",
+    "oldLabel": "UVP 35,00 €", "price": 18.49, "codePrice": 16.64 },
+  { "image": "img/product-3.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
     "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
-  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+  { "image": "img/product-4.png", "cardBg": "#fefefe", "badge": "-43%", "brand": "Head · Kinder · 21 Zoll", "name": "Paw Patrol<br>4–6 Jahre",
+    "oldLabel": "UVP 40,00 €", "price": 22.99, "codePrice": 20.69 }
  ]
 }
