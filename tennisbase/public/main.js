@@ -4,7 +4,7 @@
 // Alle "Jetzt buchen"/"Kurs buchen"-Buttons führen hierhin:
 const SPORTISION_URL = "https://www.sportision.de/club/tennisbase-schiessl-sieber-1";
 // Website von Gäuboden Padel (leer = Button führt zum Kontaktformular):
-const PADEL_URL = "";
+const PADEL_URL = "https://straubing-padel.de";
 
 document.documentElement.classList.add("js");
 

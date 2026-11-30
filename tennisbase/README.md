@@ -23,5 +23,5 @@ Danach führen alle „Jetzt anmelden“-/„Kurs buchen“-Buttons direkt zu Sp
 ## Links pflegen
 Ganz oben in `public/main.js`:
 - `SPORTISION_URL` – Buchungsportal (eingetragen)
-- `PADEL_URL` – Website von Gäuboden Padel (noch leer → Button führt zum Kontakt)
+- `PADEL_URL` – Website von Gäuboden Padel (eingetragen)
 Der Online-Shop (https://the-tennisbase.com) ist direkt im HTML verlinkt.
