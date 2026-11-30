@@ -69,25 +69,16 @@
     </a>
   </nav>
 
-  <!-- Empfehlungen / Affiliate -->
-  <section class="recs in" aria-labelledby="recs-title">
-    <div class="recs__head">
-      <h2 class="label" id="recs-title">Meine Empfehlungen</h2>
-      <span class="ad">Anzeige</span>
-    </div>
-    <ul class="recs__list" id="recs"></ul>
-    <p class="recs__note">* Affiliate-Links: Kaufst du darüber, erhalten wir eine kleine Provision. Für dich ändert sich am Preis nichts.</p>
-  </section>
 
   <!-- Social -->
-  <h2 class="label in">Folge uns</h2>
+  <h2 class="label in">Folge uns <span class="total" id="follower-total"><b>0</b> Follower</span></h2>
   <ul class="social in">
     <li><a href="https://www.instagram.com/the_tennisbase/" target="_blank" rel="noopener" aria-label="Instagram">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Instagram</span></a></li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>Instagram</span><em class="count" data-net="instagram"></em></a></li>
     <li><a href="https://www.tiktok.com/@the_tennisbase" target="_blank" rel="noopener" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.2 6.2 0 1 0 5.3 6.2V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg><span>TikTok</span></a></li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.2 6.2 0 1 0 5.3 6.2V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4z"/></svg><span>TikTok</span><em class="count" data-net="tiktok"></em></a></li>
     <li><a href="https://www.youtube.com/channel/UC_GHGi67MRZkBlMO9h6zQ8g" target="_blank" rel="noopener" aria-label="YouTube">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9v6l5-3z"/></svg><span>YouTube</span></a></li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9v6l5-3z"/></svg><span>YouTube</span><em class="count" data-net="youtube"></em></a></li>
   </ul>
 
   <!-- Kontakt -->
@@ -107,35 +98,45 @@
 
 <script>
 /* ============================================================
-   AFFILIATE-EMPFEHLUNGEN – hier pflegen
-   title: Name · text: kurze Beschreibung · url: dein Affiliate-Link
-   tag: kleines Label (z. B. "Schläger", "Rabattcode") · code: optionaler Rabattcode
-   Einträge ohne url werden als "Link folgt" angezeigt.
+   FOLLOWER-ZAHLEN – hier pflegen (nur Zahl, z. B. 125000).
+   Leer lassen = keine Zahl anzeigen. Gesamtzahl wird automatisch berechnet.
    ============================================================ */
-const AFFILIATES = [
-  { tag: "Schläger", title: "Mein Match-Schläger", text: "Der Schläger, mit dem ich trainiere und spiele.", url: "" },
-  { tag: "Saite",    title: "Meine Saite",         text: "Kontrolle und Spin, die ich meinen Spielern empfehle.", url: "" },
-  { tag: "Schuhe",   title: "Sandplatz-Schuhe",    text: "Halt und Grip auf Sand, getestet auf unserer Anlage.", url: "" },
-  { tag: "Rabatt",   title: "Partner-Rabatt",      text: "Spare mit unserem Code beim Partner-Shop.", url: "", code: "" },
-];
+const FOLLOWER = {
+  instagram: 0,
+  tiktok: 0,
+  youtube: 0,
+};
 
 (function () {
-  const list = document.getElementById("recs");
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  list.innerHTML = AFFILIATES.map((a) => {
-    const inner = `<span class="rec__tag">${esc(a.tag)}</span><b>${esc(a.title)}${a.url ? "*" : ""}</b><span class="rec__text">${esc(a.text)}</span>`
-      + (a.code ? `<span class="rec__code">Code: ${esc(a.code)}</span>` : "")
-      + `<i aria-hidden="true">${a.url ? "↗" : "Link folgt"}</i>`;
-    return a.url
-      ? `<li><a class="rec" href="${esc(a.url)}" target="_blank" rel="sponsored noopener">${inner}</a></li>`
-      : `<li><div class="rec rec--soon">${inner}</div></li>`;
-  }).join("");
-  if (!AFFILIATES.length) list.closest(".recs").hidden = true;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(".", ",") + " Mio."
+    : n >= 1e4 ? Math.round(n / 1e3) + "K" : n >= 1e3 ? (n / 1e3).toFixed(1).replace(".", ",") + "K" : String(n);
+  const animate = (el, end, delay) => {
+    if (reduce) { el.textContent = fmt(end); return; }
+    el.textContent = "0";
+    setTimeout(() => {
+      const t0 = performance.now(), dur = 1600;
+      const step = (t) => {
+        const p = Math.min((t - t0) / dur, 1);
+        el.textContent = fmt(Math.round(end * (1 - Math.pow(1 - p, 4))));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }, delay);
+  };
+
+  let total = 0;
+  document.querySelectorAll(".count").forEach((el) => {
+    const n = +FOLLOWER[el.dataset.net] || 0;
+    if (!n) { el.remove(); return; }
+    total += n;
+    animate(el, n, 1800);
+  });
+  const sum = document.getElementById("follower-total");
+  if (total) { animate(sum.querySelector("b"), total, 1600); } else { sum.remove(); }
 
   // Einblenden nacheinander
-  const items = document.querySelectorAll(".in");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  items.forEach((el, i) => { el.style.animationDelay = reduce ? "0s" : `${0.9 + i * 0.07}s`; });
+  document.querySelectorAll(".in").forEach((el, i) => { el.style.animationDelay = reduce ? "0s" : `${0.9 + i * 0.07}s`; });
 
   // Spotlight auf Karten
   document.querySelectorAll(".card, .cta").forEach((c) => c.addEventListener("pointermove", (e) => {
