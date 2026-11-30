@@ -19,3 +19,9 @@ Danach führen alle „Jetzt anmelden“-/„Kurs buchen“-Buttons direkt zu Sp
 - [x] Fotos von der alten Seite übernommen (in `public/img/`, als WebP)
 - [ ] Platzanzahl prüfen (12 Sand / 4 Halle)
 - [ ] USt-IdNr. im Impressum ergänzen, Datenschutzerklärung prüfen lassen
+
+## Links pflegen
+Ganz oben in `public/main.js`:
+- `SPORTISION_URL` – Buchungsportal (eingetragen)
+- `PADEL_URL` – Website von Gäuboden Padel (noch leer → Button führt zum Kontakt)
+Der Online-Shop (https://the-tennisbase.com) ist direkt im HTML verlinkt.

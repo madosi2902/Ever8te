@@ -5,19 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tennisbase Straubing – Tennistraining für Kinder, Erwachsene & Leistungssport</title>
   <meta name="description" content="Tennisbase Schießl & Sieber in Straubing: Einzel- und Gruppentraining, Leistungssport, Athletik und Camps mit Ex-ATP-Profi Marc Sieber. Jetzt online anmelden.">
-  <meta name="theme-color" content="#0f2a22">
+  <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
+<!-- Logo als Symbol, überall wiederverwendbar -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 180 275">
+    <g fill="none" stroke="currentColor" stroke-width="24" stroke-linejoin="round">
+      <rect x="12" y="12" width="156" height="251" rx="10"/>
+      <path d="M12 124h156M90 124v139"/>
+    </g>
+  </symbol>
+</svg>
+
 <header class="nav" id="top">
   <div class="wrap nav__inner">
     <a class="brand" href="#top" aria-label="Tennisbase Straubing – Startseite">
-      <span class="brand__ball" aria-hidden="true"></span>
-      <span class="brand__text">Tennisbase<small>Schießl &amp; Sieber · Straubing</small></span>
+      <svg class="brand__logo" aria-hidden="true"><use href="#logo"/></svg>
+      <span class="brand__text">Tennisbase<small>Schießl &amp; Sieber</small></span>
     </a>
     <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen">
       <span></span><span></span>
@@ -27,8 +38,9 @@
       <a href="#preise">Preise</a>
       <a href="#team">Team</a>
       <a href="#anlage">Anlage</a>
+      <a href="#mehr">Shop &amp; Padel</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="btn btn--accent btn--sm" href="#anmeldung" data-sportision>Jetzt anmelden</a>
+      <a class="btn btn--accent btn--sm" href="#anmeldung" data-sportision>Jetzt buchen <i aria-hidden="true">↗</i></a>
     </nav>
   </div>
 </header>
@@ -37,114 +49,123 @@
 
   <!-- HERO -->
   <section class="hero">
-    <img class="hero__bg" src="img/anlage-luftbild.webp" alt="" width="1920" height="1280" fetchpriority="high">
-    <div class="wrap hero__inner">
-      <p class="eyebrow">Tennisschule in Straubing · seit 2019</p>
-      <h1>Besser spielen.<br><span>Mit Profis an deiner Seite.</span></h1>
-      <p class="lead">Vom ersten Ballwechsel bis zur ATP-Tour: Unser Trainerteam um Ex-Profi Marc Sieber bringt dich weiter. Training, Athletik und Mentaltraining an einem Ort.</p>
-      <div class="hero__cta">
-        <a class="btn btn--accent" href="#anmeldung" data-sportision>Kurs buchen</a>
-        <a class="btn btn--ghost" href="#preise">Preise ansehen</a>
-      </div>
-      <ul class="stats" aria-label="Tennisbase in Zahlen">
-        <li><strong>236</strong><span>beste ATP-Platzierung unseres Cheftrainers</span></li>
-        <li><strong>12</strong><span>Sandplätze im Sommer</span></li>
-        <li><strong>4</strong><span>Hallenplätze im Winter</span></li>
-      </ul>
+    <div class="hero__media" aria-hidden="true">
+      <img src="img/anlage-luftbild.webp" alt="" width="1920" height="1280" fetchpriority="high" data-parallax="0.25">
     </div>
+    <svg class="hero__logo" aria-hidden="true" viewBox="0 0 180 275">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+        <rect class="draw" x="12" y="12" width="156" height="251" rx="10" pathLength="1"/>
+        <path class="draw draw--2" d="M12 124h156" pathLength="1"/>
+        <path class="draw draw--3" d="M90 124v139" pathLength="1"/>
+      </g>
+    </svg>
+
+    <div class="wrap hero__inner">
+      <p class="eyebrow hero__eyebrow"><span class="dot"></span>Tennisschule Straubing · seit 2019</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Besser</span></span>
+        <span class="line"><span>spielen<em>.</em></span></span>
+        <span class="line line--outline"><span>Mit Profis.</span></span>
+      </h1>
+      <div class="hero__bottom">
+        <p class="lead">Vom ersten Ballwechsel bis zur ATP-Tour: Unser Team um Ex-Profi Marc Sieber bringt dich weiter, mit Training, Athletik und Mentaltraining.</p>
+        <div class="hero__cta">
+          <a class="btn btn--accent btn--lg" href="#anmeldung" data-sportision>Kurs buchen <i aria-hidden="true">↗</i></a>
+          <a class="btn btn--line btn--lg" href="#training">Angebot entdecken</a>
+        </div>
+      </div>
+    </div>
+
+    <ul class="stats wrap" aria-label="Tennisbase in Zahlen">
+      <li><strong data-count="236">236</strong><span>beste ATP-Platzierung unseres Cheftrainers</span></li>
+      <li><strong data-count="12">12</strong><span>Sandplätze im Sommer</span></li>
+      <li><strong data-count="4">4</strong><span>Hallenplätze im Winter</span></li>
+      <li><strong data-count="6">6</strong><span>lizenzierte Trainer</span></li>
+    </ul>
   </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Einzeltraining</span><b></b><span>Gruppentraining</span><b></b><span>Leistungssport</span><b></b><span>Athletik</span><b></b><span>Camps</span><b></b><span>HEAD Performance Center</span><b></b>
+      <span>Einzeltraining</span><b></b><span>Gruppentraining</span><b></b><span>Leistungssport</span><b></b><span>Athletik</span><b></b><span>Camps</span><b></b><span>HEAD Performance Center</span><b></b>
+    </div>
+  </div>
 
   <!-- TRAINING -->
   <section class="section" id="training">
     <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">Unser Angebot</p>
-        <h2>Training für jedes Level</h2>
+      <header class="section__head reveal">
+        <p class="eyebrow">01 — Angebot</p>
+        <h2>Training für <span class="hl">jedes Level</span></h2>
         <p>Egal ob Einsteiger, Hobbyspieler oder Turnierprofi: Wir haben das passende Programm.</p>
       </header>
 
-      <div class="cards">
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🎾</div>
-          <h3>Einzeltraining</h3>
-          <p>Volle Aufmerksamkeit für deine Technik, Taktik und Ziele. Termine individuell nach Vereinbarung.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">👥</div>
-          <h3>Gruppentraining</h3>
-          <p>In 2er-, 3er- oder 4er-Gruppen mit festen Terminen pro Woche. Mehr Spielpraxis, günstiger Preis.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🧒</div>
-          <h3>Kinder &amp; Jugend</h3>
-          <p>Spielerischer Einstieg für Kinder und gezielte Förderung im Leistungssport. Wir sind BTV-Partner bei der Talentsuche.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">🏆</div>
-          <h3>Leistungssport</h3>
-          <p>Turnierbetreuung für Jungprofis und Profis, inklusive Videoanalyse und Entwicklungsberatung.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">⚡</div>
-          <h3>Athletik</h3>
-          <p>Tennisspezifisches Athletik- und Konditionstraining, Prävention, Belastungssteuerung und Ernährungsberatung.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon" aria-hidden="true">☀️</div>
-          <h3>Kurse &amp; Camps</h3>
-          <p>Fast-Learning-Kurse für Einsteiger und Feriencamps für Kinder. Aktuelle Termine findest du bei der Anmeldung.</p>
-        </article>
+      <div class="bento">
+        <figure class="bento__photo reveal">
+          <img src="img/kurse.webp" alt="Kursgruppe auf der Tennisbase-Anlage" width="900" height="600" loading="lazy">
+          <figcaption>Kurse &amp; Camps<span>für Kinder, Jugendliche und Erwachsene</span></figcaption>
+        </figure>
+        <article class="tile reveal"><span class="tile__no">01</span><h3>Einzeltraining</h3><p>Volle Aufmerksamkeit für deine Technik, Taktik und Ziele. Termine individuell nach Vereinbarung.</p></article>
+        <article class="tile reveal"><span class="tile__no">02</span><h3>Gruppentraining</h3><p>In 2er-, 3er- oder 4er-Gruppen mit festen Terminen pro Woche. Mehr Spielpraxis, günstiger Preis.</p></article>
+        <article class="tile reveal"><span class="tile__no">03</span><h3>Kinder &amp; Jugend</h3><p>Spielerischer Einstieg und gezielte Förderung im Leistungssport. Wir sind BTV-Partner bei der Talentsuche.</p></article>
+        <article class="tile reveal"><span class="tile__no">04</span><h3>Leistungssport</h3><p>Turnierbetreuung für Jungprofis und Profis, inklusive Videoanalyse und Mentaltraining.</p></article>
+        <article class="tile reveal"><span class="tile__no">05</span><h3>Athletik</h3><p>Tennisspezifische Athletik, Prävention, Belastungssteuerung und Ernährungsberatung.</p></article>
+        <article class="tile reveal"><span class="tile__no">06</span><h3>Fast Learning</h3><p>Kompakte Kurse für Einsteiger: In kurzer Zeit sicher spielen. Termine findest du in der Buchung.</p></article>
       </div>
     </div>
   </section>
 
   <!-- PREISE -->
-  <section class="section section--tint" id="preise">
+  <section class="section section--light" id="preise">
     <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">Preise</p>
+      <header class="section__head reveal">
+        <p class="eyebrow">02 — Preise</p>
         <h2>Transparent &amp; fair</h2>
-        <p>Alle Preise gelten pro Person für 60 Minuten. Gruppentraining findet zu festen Terminen pro Woche statt.</p>
+        <p>Alle Preise pro Person für 60 Minuten. Gruppentraining zu festen Terminen pro Woche.</p>
       </header>
 
-      <div class="tabs" role="tablist" aria-label="Trainerkategorie">
+      <div class="tabs reveal" role="tablist" aria-label="Trainerkategorie">
+        <span class="tabs__pill" aria-hidden="true"></span>
         <button role="tab" aria-selected="true" aria-controls="p-a" id="t-a">Cheftrainer</button>
         <button role="tab" aria-selected="false" aria-controls="p-b" id="t-b" tabindex="-1">Kategorie B</button>
         <button role="tab" aria-selected="false" aria-controls="p-c" id="t-c" tabindex="-1">Kategorie C</button>
       </div>
 
       <div class="price-panel" role="tabpanel" id="p-a" aria-labelledby="t-a">
-        <p class="price-panel__note">Marc Sieber · DTB-A-Lizenz · Schwerpunkt Leistungssport, Jungprofis &amp; Profis</p>
+        <p class="price-panel__note">Marc Sieber · DTB-A-Lizenz · Leistungssport, Jungprofis &amp; Profis</p>
         <div class="prices">
-          <div class="price"><span>Einzel</span><strong>52 €</strong></div>
-          <div class="price"><span>2er-Gruppe</span><strong>27 €</strong></div>
-          <div class="price"><span>3er-Gruppe</span><strong>19 €</strong></div>
-          <div class="price"><span>4er-Gruppe</span><strong>15 €</strong></div>
+          <div class="price price--hero"><span>Einzel</span><strong>52<sup>€</sup></strong></div>
+          <div class="price"><span>2er-Gruppe</span><strong>27<sup>€</sup></strong></div>
+          <div class="price"><span>3er-Gruppe</span><strong>19<sup>€</sup></strong></div>
+          <div class="price"><span>4er-Gruppe</span><strong>15<sup>€</sup></strong></div>
         </div>
       </div>
       <div class="price-panel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
         <p class="price-panel__note">B-Trainer · Leistungs- und Breitensport, Erwachsene, Kinder &amp; Jugend</p>
         <div class="prices">
-          <div class="price"><span>Einzel</span><strong>45 €</strong></div>
-          <div class="price"><span>2er-Gruppe</span><strong>25 €</strong></div>
-          <div class="price"><span>3er-Gruppe</span><strong>17 €</strong></div>
-          <div class="price"><span>4er-Gruppe</span><strong>13 €</strong></div>
+          <div class="price price--hero"><span>Einzel</span><strong>45<sup>€</sup></strong></div>
+          <div class="price"><span>2er-Gruppe</span><strong>25<sup>€</sup></strong></div>
+          <div class="price"><span>3er-Gruppe</span><strong>17<sup>€</sup></strong></div>
+          <div class="price"><span>4er-Gruppe</span><strong>13<sup>€</sup></strong></div>
         </div>
       </div>
       <div class="price-panel" role="tabpanel" id="p-c" aria-labelledby="t-c" hidden>
         <p class="price-panel__note">C-Trainer · Breitensport, Erwachsene, Kinder &amp; Jugend</p>
         <div class="prices">
-          <div class="price"><span>Einzel</span><strong>40 €</strong></div>
-          <div class="price"><span>2er-Gruppe</span><strong>22 €</strong></div>
-          <div class="price"><span>3er-Gruppe</span><strong>15 €</strong></div>
-          <div class="price"><span>4er-Gruppe</span><strong>12 €</strong></div>
+          <div class="price price--hero"><span>Einzel</span><strong>40<sup>€</sup></strong></div>
+          <div class="price"><span>2er-Gruppe</span><strong>22<sup>€</sup></strong></div>
+          <div class="price"><span>3er-Gruppe</span><strong>15<sup>€</sup></strong></div>
+          <div class="price"><span>4er-Gruppe</span><strong>12<sup>€</sup></strong></div>
         </div>
       </div>
 
-      <div class="service">
+      <div class="service reveal">
         <div>
+          <p class="eyebrow">Offizielles HEAD Performance Center</p>
           <h3>Schläger-Service</h3>
-          <p>Offizielles HEAD Performance Center: Schläger- und Saitenberatung durch unsere Trainer und Testschläger zum Ausleihen.</p>
+          <p>Schläger- und Saitenberatung durch unsere Trainer und Testschläger zum Ausleihen.</p>
+          <a class="btn btn--dark" href="https://the-tennisbase.com" target="_blank" rel="noopener">Zum Online-Shop <i aria-hidden="true">↗</i></a>
         </div>
         <ul>
           <li><span>Besaitung</span><strong>15 €</strong></li>
@@ -155,23 +176,23 @@
   </section>
 
   <!-- ANMELDUNG -->
-  <section class="section signup" id="anmeldung">
+  <section class="signup" id="anmeldung">
     <div class="wrap signup__inner">
-      <div>
-        <p class="eyebrow">Anmeldung</p>
-        <h2>In 3 Schritten auf den Platz</h2>
+      <div class="reveal">
+        <p class="eyebrow">03 — Anmeldung</p>
+        <h2>In 3 Schritten<br>auf den Platz.</h2>
         <ol class="steps">
-          <li><strong>Kurs wählen</strong><span>Training, Kurs oder Camp in unserem Buchungsportal auf Sportision aussuchen.</span></li>
-          <li><strong>Online anmelden</strong><span>Konto anlegen, Daten eingeben und Platz sichern. Dauert etwa 2 Minuten.</span></li>
-          <li><strong>Loslegen</strong><span>Du bekommst eine Bestätigung per E-Mail. Wir sehen uns auf dem Platz!</span></li>
+          <li><strong>Kurs wählen</strong><span>Training, Kurs oder Camp auf Sportision aussuchen.</span></li>
+          <li><strong>Online anmelden</strong><span>Konto anlegen und Platz sichern. Dauert etwa 2 Minuten.</span></li>
+          <li><strong>Loslegen</strong><span>Bestätigung per E-Mail. Wir sehen uns auf dem Platz!</span></li>
         </ol>
       </div>
-      <div class="signup__box">
-        <img class="signup__img" src="img/kurse.webp" alt="Kursgruppe auf der Tennisbase-Anlage" width="900" height="600" loading="lazy">
-        <h3>Online buchen</h3>
-        <p>Alle aktuellen Kurse, Camps und freien Trainingsplätze findest du auf Sportision.</p>
-        <a class="btn btn--accent btn--block" href="#kontakt" data-sportision data-sportision-label="Zu Sportision ↗">Zur Anmeldung</a>
-        <p class="signup__alt">Unsicher, was passt? <a href="#kontakt">Schreib uns kurz</a>, wir beraten dich gern.</p>
+      <div class="signup__cta reveal">
+        <a class="ball-btn" href="#kontakt" data-sportision>
+          <span class="ball-btn__ball" aria-hidden="true"></span>
+          <span class="ball-btn__text">Jetzt auf<br>Sportision<br>buchen ↗</span>
+        </a>
+        <p>Unsicher, was passt? <a href="#kontakt">Schreib uns kurz</a>, wir beraten dich gern.</p>
       </div>
     </div>
   </section>
@@ -179,103 +200,130 @@
   <!-- TEAM -->
   <section class="section" id="team">
     <div class="wrap">
-      <header class="section__head">
-        <p class="eyebrow">Team</p>
-        <h2>Unsere Trainer</h2>
+      <header class="section__head reveal">
+        <p class="eyebrow">04 — Team</p>
+        <h2>Unsere <span class="hl">Trainer</span></h2>
         <p>Lizenzierte Trainer mit Erfahrung aus Bundesliga, Davis Cup und ATP-Tour.</p>
       </header>
 
-      <article class="lead-coach">
-        <img class="lead-coach__img" src="img/marc-sieber-action.webp" alt="Marc Sieber beim Vorhand-Schlag auf Sand" width="480" height="640" loading="lazy">
-        <div>
-          <p class="tag">Cheftrainer &amp; Inhaber</p>
+      <article class="coach reveal">
+        <div class="coach__img">
+          <img src="img/marc-sieber-action.webp" alt="Marc Sieber beim Vorhand-Schlag auf Sand" width="480" height="640" loading="lazy">
+          <span class="coach__rank" aria-hidden="true">ATP<b>236</b></span>
+        </div>
+        <div class="coach__body">
+          <p class="eyebrow">Cheftrainer &amp; Inhaber</p>
           <h3>Marc Sieber</h3>
           <p>Elf Jahre Tennisprofi auf der ATP- und ITF-Tour, beste Weltranglistenposition 236. Heute DTB-A-Trainer, ATP-zertifizierter International Coach und staatlich geprüfter Sportmentaltrainer.</p>
           <ul class="chips">
             <li>5× Deutscher Jugendmeister</li>
             <li>13 Future-Titel</li>
-            <li>Vizeweltmeister H35 (2023)</li>
+            <li>Vizeweltmeister H35</li>
           </ul>
         </div>
       </article>
 
       <div class="team">
-        <article class="member">
-          <img class="avatar" src="img/sebastian-schiessl.webp" alt="Sebastian Schießl" width="480" height="480" loading="lazy">
-          <h3>Sebastian Schießl</h3>
-          <p class="tag">Manager &amp; Inhaber</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/sebastian-schiessl.webp" alt="Sebastian Schießl" width="480" height="480" loading="lazy"></div>
+          <h3>Sebastian Schießl</h3><p class="tag">Manager &amp; Inhaber</p>
         </article>
-        <article class="member">
-          <img class="avatar" src="img/arpi-csizmarik.webp" alt="Arpi Csizmarik" width="480" height="480" loading="lazy">
-          <h3>Arpi Csizmarik</h3>
-          <p class="tag">B-Trainer (BTV)</p>
-          <p>Über 25 Jahre hauptberuflich Tennislehrer, ehemals im ungarischen Davis-Cup-Kader.</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/arpi-csizmarik.webp" alt="Arpi Csizmarik" width="480" height="480" loading="lazy"></div>
+          <h3>Arpi Csizmarik</h3><p class="tag">B-Trainer (BTV)</p>
+          <p>Über 25 Jahre Tennislehrer, ehemals im ungarischen Davis-Cup-Kader.</p>
         </article>
-        <article class="member">
-          <img class="avatar" src="img/radek-kuchynka.webp" alt="Radek Kuchynka" width="480" height="480" loading="lazy">
-          <h3>Radek Kuchynka</h3>
-          <p class="tag">B-Trainer</p>
-          <p>Über 20 Jahre im Leistungssport, ehemaliger Cheftrainer des TC Rot-Weiß Cham.</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/radek-kuchynka.webp" alt="Radek Kuchynka" width="480" height="480" loading="lazy"></div>
+          <h3>Radek Kuchynka</h3><p class="tag">B-Trainer</p>
+          <p>Über 20 Jahre im Leistungssport, Ex-Cheftrainer TC Rot-Weiß Cham.</p>
         </article>
-        <article class="member">
-          <img class="avatar" src="img/christoph-meister.webp" alt="Christoph Meister" width="480" height="480" loading="lazy">
-          <h3>Christoph Meister</h3>
-          <p class="tag">ITF/ATP Touring Coach</p>
-          <p>Über 15 Jahre hauptberuflich Tennislehrer, mehrfacher Niederbayerischer Jugendmeister.</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/christoph-meister.webp" alt="Christoph Meister" width="480" height="480" loading="lazy"></div>
+          <h3>Christoph Meister</h3><p class="tag">ITF/ATP Touring Coach</p>
+          <p>Über 15 Jahre Tennislehrer, mehrfacher Niederbayerischer Jugendmeister.</p>
         </article>
-        <article class="member">
-          <img class="avatar" src="img/bastian-jachens.webp" alt="Bastian Jachens" width="480" height="480" loading="lazy">
-          <h3>Bastian Jachens</h3>
-          <p class="tag">B-Trainer (BTV)</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/bastian-jachens.webp" alt="Bastian Jachens" width="480" height="480" loading="lazy"></div>
+          <h3>Bastian Jachens</h3><p class="tag">B-Trainer (BTV)</p>
         </article>
-        <article class="member">
-          <img class="avatar" src="img/stephan-seeck.webp" alt="Stephan Seeck" width="480" height="480" loading="lazy">
-          <h3>Stephan Seeck</h3>
-          <p class="tag">Athletiktrainer</p>
-          <p>Staatlich geprüfter Sportlehrer (TU München), Junioren-Weltmeister im Viererbob.</p>
+        <article class="member reveal">
+          <div class="member__img"><img src="img/stephan-seeck.webp" alt="Stephan Seeck" width="480" height="480" loading="lazy"></div>
+          <h3>Stephan Seeck</h3><p class="tag">Athletiktrainer</p>
+          <p>Staatl. geprüfter Sportlehrer (TU München), Junioren-Weltmeister im Viererbob.</p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- ANLAGE -->
-  <section class="section section--dark" id="anlage">
-    <div class="wrap anlage">
-      <div>
-        <p class="eyebrow">Anlage</p>
-        <h2>Ganzjährig spielen</h2>
-        <p>Wir trainieren auf der Anlage des TC Rot-Weiß Straubing e.V.: im Sommer auf 12 Sandplätzen, im Winter auf 4 Hallenplätzen.</p>
-        <address>
-          Wundermühlweg 51<br>94315 Straubing
-        </address>
-        <a class="btn btn--ghost" href="https://www.openstreetmap.org/search?query=Wundermühlweg%2051%2C%2094315%20Straubing" target="_blank" rel="noopener">Route planen ↗</a>
+  <section class="section anlage-sec" id="anlage">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">05 — Anlage</p>
+        <h2>Ganzjährig <span class="hl">spielen</span></h2>
+        <p>Auf der Anlage des TC Rot-Weiß Straubing e.V.: im Sommer auf Sand, im Winter in der Halle.</p>
+      </header>
+      <div class="seasons">
+        <figure class="season reveal">
+          <img src="img/sommer.webp" alt="Training auf den Sandplätzen im Sommer" width="900" height="675" loading="lazy">
+          <figcaption><b>Sommer</b><span>12 Sandplätze</span></figcaption>
+        </figure>
+        <figure class="season reveal">
+          <img src="img/halle.webp" alt="Kindertraining in der Tennishalle" width="900" height="600" loading="lazy">
+          <figcaption><b>Winter</b><span>4 Hallenplätze</span></figcaption>
+        </figure>
       </div>
-      <div class="anlage__visual" aria-hidden="true">
-        <div class="season season--summer" style="background-image:url(img/sommer.webp)"><strong>Sommer</strong><span>12 Sandplätze</span></div>
-        <div class="season season--winter" style="background-image:url(img/halle.webp)"><strong>Winter</strong><span>4 Hallenplätze</span></div>
+      <div class="address reveal">
+        <address>Wundermühlweg 51 · 94315 Straubing</address>
+        <a class="btn btn--line" href="https://www.openstreetmap.org/search?query=Wundermühlweg%2051%2C%2094315%20Straubing" target="_blank" rel="noopener">Route planen <i aria-hidden="true">↗</i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP & PADEL -->
+  <section class="section section--line" id="mehr">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">06 — Mehr als Tennis</p>
+        <h2>Shop &amp; <span class="hl">Padel</span></h2>
+      </header>
+      <div class="more">
+        <a class="more__card more__card--shop reveal" href="https://the-tennisbase.com" target="_blank" rel="noopener">
+          <span class="more__kicker">Online-Shop</span>
+          <strong>The Tennisbase<br>Shop</strong>
+          <span class="more__text">Schläger, Saiten, Bekleidung und Zubehör von HEAD und Solinco, ausgewählt von unseren Trainern.</span>
+          <span class="more__go">Zum Shop <i aria-hidden="true">↗</i></span>
+        </a>
+        <a class="more__card more__card--padel reveal" href="#kontakt" data-padel>
+          <span class="more__racket" aria-hidden="true"></span>
+          <span class="more__kicker">Gäuboden Padel</span>
+          <strong>Lust auf<br>Padel?</strong>
+          <span class="more__text">Der Trendsport aus Spanien: schnell gelernt, gespielt im Doppel und mit jeder Menge Spaß. Jetzt auch in Straubing.</span>
+          <span class="more__go">Mehr erfahren <i aria-hidden="true">↗</i></span>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- KONTAKT -->
-  <section class="section" id="kontakt">
+  <section class="section section--line" id="kontakt">
     <div class="wrap contact">
-      <div>
-        <p class="eyebrow">Kontakt</p>
-        <h2>Fragen? Melde dich!</h2>
-        <p>Wir beraten dich gern, welches Training zu dir passt.</p>
+      <div class="reveal">
+        <p class="eyebrow">07 — Kontakt</p>
+        <h2>Fragen?<br><span class="hl">Melde dich.</span></h2>
         <ul class="contact__list">
-          <li><span>Telefon &amp; WhatsApp</span><a href="tel:+491705559207">0170 5559207</a><small>Mo–Sa, 8–20 Uhr</small></li>
+          <li><span>Telefon &amp; WhatsApp · Mo–Sa 8–20 Uhr</span><a href="tel:+491705559207">0170 5559207</a></li>
           <li><span>E-Mail</span><a href="mailto:tennisbase@schiessl-sieber.de">tennisbase@schiessl-sieber.de</a></li>
         </ul>
         <ul class="social">
-          <li><a href="https://www.instagram.com/the_tennisbase/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://www.facebook.com/tennisbaseschiesslsieber" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a href="https://www.youtube.com/channel/UC_GHGi67MRZkBlMO9h6zQ8g" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/the_tennisbase/" target="_blank" rel="noopener">Instagram ↗</a></li>
+          <li><a href="https://www.facebook.com/tennisbaseschiesslsieber" target="_blank" rel="noopener">Facebook ↗</a></li>
+          <li><a href="https://www.youtube.com/channel/UC_GHGi67MRZkBlMO9h6zQ8g" target="_blank" rel="noopener">YouTube ↗</a></li>
         </ul>
       </div>
 
-      <form class="form" name="anfrage" method="POST" action="/danke.html" data-netlify="true" netlify-honeypot="website">
+      <form class="form reveal" name="anfrage" method="POST" action="/danke.html" data-netlify="true" netlify-honeypot="website">
         <input type="hidden" name="form-name" value="anfrage">
         <p class="hp"><label>Nicht ausfüllen: <input name="website"></label></p>
         <label>Name<input name="name" autocomplete="name" required></label>
@@ -294,20 +342,26 @@
         </label>
         <label>Nachricht<textarea name="nachricht" rows="4" required></textarea></label>
         <label class="check"><input type="checkbox" name="datenschutz" required> <span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung der Anfrage einverstanden.</span></label>
-        <button class="btn btn--primary btn--block" type="submit">Anfrage senden</button>
+        <button class="btn btn--accent btn--block btn--lg" type="submit">Anfrage senden <i aria-hidden="true">→</i></button>
       </form>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="wrap footer__inner">
-    <p><strong>Tennisbase Schießl &amp; Sieber</strong><br>Aus Spaß am Sport!</p>
-    <nav aria-label="Rechtliches">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </nav>
-    <p class="footer__small">© <span data-year>2026</span> Tennisbase Schießl &amp; Sieber GbR</p>
+  <div class="wrap">
+    <div class="footer__top">
+      <svg class="footer__logo" aria-hidden="true"><use href="#logo"/></svg>
+      <p>Aus Spaß am Sport!</p>
+      <nav aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="https://the-tennisbase.com" target="_blank" rel="noopener">Online-Shop ↗</a>
+        <a href="#top">Nach oben ↑</a>
+      </nav>
+    </div>
+    <p class="footer__word" aria-hidden="true">TENNISBASE</p>
+    <p class="footer__small">© <span data-year>2026</span> Tennisbase Schießl &amp; Sieber GbR · Straubing</p>
   </div>
 </footer>
 
