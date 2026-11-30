@@ -152,7 +152,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Training (Bento) ---------- */
 .bento { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.bento__photo { grid-column: span 2; grid-row: span 3; margin: 0; position: relative; border-radius: var(--radius); overflow: hidden; min-height: 420px; }
+.bento__photo { grid-column: span 2; grid-row: span 2; margin: 0; position: relative; border-radius: var(--radius); overflow: hidden; min-height: 420px; }
 .bento__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
 .bento__photo:hover img { transform: scale(1.06); }
 .bento__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, rgba(0,0,0,.85)); }
@@ -164,6 +164,9 @@ p { margin: 0 0 1em; }
 .tile:hover::before { opacity: 1; }
 .tile__no { font: 600 .85rem/1 var(--display); color: var(--ball); display: block; margin-bottom: 44px; }
 .tile p { color: var(--muted); margin: 0; font-size: .95rem; }
+.tile--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 60px 1fr 1.4fr; align-items: center; gap: 8px 24px; }
+.tile--wide .tile__no, .tile--wide h3 { margin: 0; }
+@media (max-width: 700px) { .tile--wide { grid-template-columns: 1fr; } .tile--wide .tile__no { margin-bottom: 16px; } }
 @media (max-width: 1000px) { .bento { grid-template-columns: repeat(2, 1fr); } .bento__photo { grid-row: span 1; } }
 @media (max-width: 600px) { .bento { grid-template-columns: 1fr; } .bento__photo { grid-column: auto; min-height: 340px; } .tile__no { margin-bottom: 24px; } }
 
