@@ -137,7 +137,7 @@ const SLIDES = [
     body('Was klappt? Was macht der Gegner? Nimm dir *ein* Ziel vor, z. B. mehr Bälle *cross* spielen: Das Netz ist in der Mitte niedriger und der Platz diagonal länger.', 90, y + 30, 900, 40);
     miniCourt(330, 830, 420, 390);
     arrow(400, 1190, 690, 870, PINK, 9, 40);
-    txt('cross', 760, 990, 44, { rot: -0.1, col: PINK, font: 'italic 800' });
+    txt('cross', 835, 990, 44, { rot: -0.1, col: PINK, font: 'italic 800' });
   },
   () => {
     frame(4, '75–90 SEK');
@@ -145,7 +145,7 @@ const SLIDES = [
     body('Saiten richten, Griff checken, ein *Fokuswort* wählen, z. B. „Beine!“ Dann aufstehen, bevor die Zeit um ist.', 90, y + 40, 900);
     stopwatch(220, 1060, 95, '', 0.999);
     drawPlayer(heroP(470, 1225, 0.55, POSE.racket, 'smug', { racket: true }));
-    bubble6('BEINE!', 780, 880, [560, 960]);
+    bubble6('BEINE!', 800, 820, [680, 930]);
   },
   () => {
     frame(5, 'GUT ZU WISSEN');
