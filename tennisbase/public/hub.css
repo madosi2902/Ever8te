@@ -21,18 +21,41 @@ a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 :focus-visible { outline: 2px solid var(--ball); outline-offset: 3px; }
 
-.hub { width: min(560px, 100% - 32px); margin: 0 auto; padding: max(48px, env(safe-area-inset-top)) 0 40px; }
+.hub { width: min(560px, 100% - 32px); margin: 0 auto; padding: 0 0 40px; }
 
-/* Kopf */
-.head { text-align: center; margin-bottom: 28px; }
-.head__logo { width: 54px; margin: 0 auto 20px; color: var(--white); overflow: visible; }
-.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.4s var(--ease) .1s forwards; }
-.draw--2 { animation-delay: 1s; animation-duration: .6s; }
-.draw--3 { animation-delay: 1.3s; animation-duration: .6s; }
+/* Hero mit Portrait */
+.hero { position: relative; width: min(680px, 100%); margin: 0 auto -54px; aspect-ratio: 900 / 1040; max-height: 86svh; overflow: hidden; isolation: isolate;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(180deg, transparent, #000 8%, #000 80%, transparent);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(180deg, transparent, #000 8%, #000 80%, transparent); mask-composite: intersect; }
+@media (max-width: 600px) { .hero { -webkit-mask-image: linear-gradient(180deg, #000 80%, transparent); mask-image: linear-gradient(180deg, #000 80%, transparent); } }
+.hero__img { position: absolute; inset: 0; z-index: -3; }
+.hero__img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; filter: brightness(0) contrast(1.1);
+  animation: reveal 2.2s var(--ease) .1s forwards, breathe 14s ease-in-out 2.3s infinite alternate; transform: scale(1.18); }
+@keyframes reveal { to { filter: brightness(1) contrast(1.1); transform: scale(1.04); } }
+@keyframes breathe { from { transform: scale(1.04); } to { transform: scale(1.1) translateY(-1.5%); } }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(10,10,10,.35) 0%, transparent 22%, transparent 48%, rgba(10,10,10,.75) 78%, var(--black) 100%); }
+.hero__glow { position: absolute; left: 50%; top: 8%; width: 120%; aspect-ratio: 1; translate: -50% 0; z-index: -2; border-radius: 50%;
+  background: radial-gradient(circle, rgba(215,255,58,.22), transparent 55%); mix-blend-mode: soft-light; animation: glow 5s ease-in-out infinite alternate; }
+@keyframes glow { from { opacity: .5; scale: .95; } to { opacity: 1; scale: 1.05; } }
+.hero__shine { position: absolute; inset: -20% -60%; z-index: -1; pointer-events: none;
+  background: linear-gradient(105deg, transparent 42%, rgba(255,255,255,.16) 50%, transparent 58%); transform: translateX(-60%);
+  animation: shine 8s ease-in-out 1.6s infinite; mix-blend-mode: overlay; }
+@keyframes shine { 0% { transform: translateX(-60%); } 30%, 100% { transform: translateX(60%); } }
+.hero__court { position: absolute; inset: 4% 6% 10%; width: 88%; height: 86%; color: rgba(215,255,58,.7); z-index: 0; pointer-events: none; mix-blend-mode: screen; animation: courtfade 1.5s ease 3.8s forwards; }
+@keyframes courtfade { to { opacity: .35; } }
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2s var(--ease) .8s forwards; }
+.draw--2 { animation-delay: 2.2s; animation-duration: 1s; }
+.draw--3 { animation-delay: 2.7s; animation-duration: 1s; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
-.head h1 { font: 700 clamp(2.2rem, 9vw, 3rem)/1 var(--display); letter-spacing: -.045em; text-transform: uppercase; margin: 0 0 12px; opacity: 0; animation: up .8s var(--ease) .5s forwards; }
-.head h1 span { color: var(--ball); }
-.head p { color: var(--muted); margin: 0; opacity: 0; animation: up .8s var(--ease) .7s forwards; }
+.hero__text { position: absolute; left: 0; right: 0; bottom: 64px; z-index: 1; text-align: center; padding: 0 16px; }
+.hero__logo { width: 26px; margin: 0 auto 14px; color: var(--ball); opacity: 0; animation: up .8s var(--ease) 1.4s forwards; }
+.hero h1 { font: 700 clamp(2.6rem, 12vw, 4.2rem)/.9 var(--display); letter-spacing: -.055em; text-transform: uppercase; margin: 0 0 12px; text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+.hero h1 .w { display: inline-block; opacity: 0; transform: translateY(40%); filter: blur(8px); animation: word 1s var(--ease) 1.5s forwards; }
+.hero h1 .w--hl { color: var(--ball); animation-delay: 1.7s; }
+@keyframes word { to { opacity: 1; transform: none; filter: blur(0); } }
+.hero p { color: rgba(255,255,255,.72); margin: 0; opacity: 0; animation: up .8s var(--ease) 1.9s forwards; }
+.hub { position: relative; z-index: 2; }
 
 /* Einblenden */
 .in { opacity: 0; animation: up .7s var(--ease) forwards; }
@@ -118,5 +141,6 @@ img { display: block; max-width: 100%; }
 
 @media (max-width: 380px) { .card--ever8te { padding-right: 110px; } .card__bag { width: 104px; } }
 @media (prefers-reduced-motion: reduce) {
+  .hero__img img { filter: none; transform: none; } .hero h1 .w { filter: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
