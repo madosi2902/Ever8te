@@ -5,7 +5,7 @@
    Solange leer, führen die Buttons zum Abschnitt "Anmeldung"
    bzw. zum Kontaktformular.
    ============================================================ */
-const SPORTISION_URL = "";
+const SPORTISION_URL = "https://www.sportision.de/club/tennisbase-schiessl-sieber-1";
 
 document.addEventListener("DOMContentLoaded", () => {
   // Sportision-Buttons verknüpfen

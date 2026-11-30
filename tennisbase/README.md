@@ -14,8 +14,8 @@ In `public/main.js` ganz oben `SPORTISION_URL` eintragen, z. B.
 Danach führen alle „Jetzt anmelden“-/„Kurs buchen“-Buttons direkt zu Sportision.
 
 ## Noch offen
-- [ ] Sportision-Link eintragen
+- [x] Sportision-Link eingetragen
 - [ ] Telefonnummer prüfen (alte Seite: 0170 5559207 / 09427 9588891 / 09421 186130)
-- [ ] Trainerfotos: in `public/img/` legen und im `.avatar` ein `<img>` statt der Initialen einsetzen
+- [x] Fotos von der alten Seite übernommen (in `public/img/`, als WebP)
 - [ ] Platzanzahl prüfen (12 Sand / 4 Halle)
 - [ ] USt-IdNr. im Impressum ergänzen, Datenschutzerklärung prüfen lassen
