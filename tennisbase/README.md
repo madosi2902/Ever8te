@@ -25,3 +25,8 @@ Ganz oben in `public/main.js`:
 - `SPORTISION_URL` – Buchungsportal (eingetragen)
 - `PADEL_URL` – Website von Gäuboden Padel (eingetragen)
 Der Online-Shop (https://the-tennisbase.com) ist direkt im HTML verlinkt.
+
+## Link-Hub (/links)
+`public/links.html` – Linktree-artige Zentrale (auch erreichbar über /hub).
+Affiliate-Empfehlungen ganz unten in `links.html` im Array `AFFILIATES` pflegen
+(title, text, url, tag, optional code). Ohne url erscheint „Link folgt“.

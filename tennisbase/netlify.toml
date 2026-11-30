@@ -8,3 +8,14 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
+
+# Link-Hub: tennisbase-straubing.de/links (auch /hub)
+[[redirects]]
+  from = "/links"
+  to = "/links.html"
+  status = 200
+
+[[redirects]]
+  from = "/hub"
+  to = "/links"
+  status = 301
