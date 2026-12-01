@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tennisbase Straubing – Tennistraining für Kinder, Erwachsene & Leistungssport</title>
-  <meta name="description" content="Tennisbase Schießl & Sieber in Straubing: Einzel- und Gruppentraining, Leistungssport, Athletik und Camps mit Ex-ATP-Profi Marc Sieber. Jetzt online anmelden.">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Tennisbase Schießl & Sieber in Straubing: Personal Training 1:1, Gruppentraining bis 4 Spieler, Kinder & Jugend, Leistungssport, BTV-Talentsichtung und Athletik. Jetzt online buchen.">
+  <meta name="theme-color" content="#f6f4ee">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
@@ -14,7 +14,6 @@
 
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
-<!-- Logo als Symbol, überall wiederverwendbar -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="logo" viewBox="0 0 180 275">
     <g fill="none" stroke="currentColor" stroke-width="24" stroke-linejoin="round">
@@ -40,7 +39,7 @@
       <a href="#anlage">Anlage</a>
       <a href="#mehr">Shop &amp; Padel</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="btn btn--accent btn--sm" href="#anmeldung" data-sportision>Jetzt buchen <i aria-hidden="true">↗</i></a>
+      <a class="btn btn--dark btn--sm" href="#anmeldung" data-sportision>Jetzt buchen <i aria-hidden="true">↗</i></a>
     </nav>
   </div>
 </header>
@@ -49,46 +48,50 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero__media" aria-hidden="true">
-      <img src="img/anlage-luftbild.webp" alt="" width="1920" height="1280" fetchpriority="high" data-parallax="0.25">
-    </div>
-    <svg class="hero__logo" aria-hidden="true" viewBox="0 0 180 275">
-      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round">
-        <rect class="draw" x="12" y="12" width="156" height="251" rx="10" pathLength="1"/>
-        <path class="draw draw--2" d="M12 124h156" pathLength="1"/>
-        <path class="draw draw--3" d="M90 124v139" pathLength="1"/>
-      </g>
-    </svg>
-
-    <div class="wrap hero__inner">
-      <p class="eyebrow hero__eyebrow"><span class="dot"></span>Tennisschule Straubing · seit 2019</p>
-      <h1 class="hero__title">
-        <span class="line"><span>Besser</span></span>
-        <span class="line"><span>spielen<em>.</em></span></span>
-        <span class="line line--outline"><span>Mit Profis.</span></span>
-      </h1>
-      <div class="hero__bottom">
-        <p class="lead">Vom ersten Ballwechsel bis zur ATP-Tour: Unser Team um Ex-Profi Marc Sieber bringt dich weiter, mit Training, Athletik und Mentaltraining.</p>
-        <div class="hero__cta">
-          <a class="btn btn--accent btn--lg" href="#anmeldung" data-sportision>Kurs buchen <i aria-hidden="true">↗</i></a>
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow hero__in" style="--i:0"><span class="dot"></span>Tennisschule Straubing · seit 2019</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Besser</span></span>
+          <span class="line"><span>spielen<em>.</em></span></span>
+          <span class="line line--outline"><span>Mit Profis.</span></span>
+        </h1>
+        <p class="lead hero__in" style="--i:3">Vom ersten Ballwechsel bis zur ATP-Tour: Unser Team um Ex-Profi Marc Sieber bringt dich weiter, mit Training, Athletik und Mentaltraining.</p>
+        <div class="hero__cta hero__in" style="--i:4">
+          <a class="btn btn--dark btn--lg" href="#anmeldung" data-sportision>Kurs buchen <i aria-hidden="true">↗</i></a>
           <a class="btn btn--line btn--lg" href="#training">Angebot entdecken</a>
         </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__photo">
+          <img src="img/anlage-luftbild.webp" alt="Die Tennisanlage in Straubing von oben" width="1920" height="1280" fetchpriority="high" data-parallax="0.06">
+          <svg class="hero__logo" viewBox="0 0 180 275" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round">
+              <rect class="draw" x="12" y="12" width="156" height="251" rx="10" pathLength="1"/>
+              <path class="draw draw--2" d="M12 124h156" pathLength="1"/>
+              <path class="draw draw--3" d="M90 124v139" pathLength="1"/>
+            </g>
+          </svg>
+        </div>
+        <div class="badge badge--atp" aria-hidden="true"><small>ATP</small><b>236</b><span>beste Platzierung<br>unseres Cheftrainers</span></div>
+        <div class="badge badge--head" aria-hidden="true"><span class="badge__dot"></span>Offizielles HEAD<br>Performance Center</div>
       </div>
     </div>
 
     <ul class="stats wrap" aria-label="Tennisbase in Zahlen">
-      <li><strong data-count="236">236</strong><span>beste ATP-Platzierung unseres Cheftrainers</span></li>
       <li><strong data-count="12">12</strong><span>Sandplätze im Sommer</span></li>
       <li><strong data-count="4">4</strong><span>Hallenplätze im Winter</span></li>
       <li><strong data-count="6">6</strong><span>lizenzierte Trainer</span></li>
+      <li><strong>max.&nbsp;<span data-count="4">4</span></strong><span>Spieler pro Gruppe</span></li>
     </ul>
   </section>
 
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee__track">
-      <span>Einzeltraining</span><b></b><span>Gruppentraining</span><b></b><span>Leistungssport</span><b></b><span>Athletik</span><b></b><span>Camps</span><b></b><span>HEAD Performance Center</span><b></b>
-      <span>Einzeltraining</span><b></b><span>Gruppentraining</span><b></b><span>Leistungssport</span><b></b><span>Athletik</span><b></b><span>Camps</span><b></b><span>HEAD Performance Center</span><b></b>
+      <span>Personal Training</span><b></b><span>Gruppentraining</span><b></b><span>Kinder &amp; Jugend</span><b></b><span>BTV-Talentsichtung</span><b></b><span>Athletik</span><b></b><span>HEAD Performance Center</span><b></b>
+      <span>Personal Training</span><b></b><span>Gruppentraining</span><b></b><span>Kinder &amp; Jugend</span><b></b><span>BTV-Talentsichtung</span><b></b><span>Athletik</span><b></b><span>HEAD Performance Center</span><b></b>
     </div>
   </div>
 
@@ -98,29 +101,60 @@
       <header class="section__head reveal">
         <p class="eyebrow">01 — Angebot</p>
         <h2>Training für <span class="hl">jedes Level</span></h2>
-        <p>Egal ob Einsteiger, Hobbyspieler oder Turnierprofi: Wir haben das passende Programm.</p>
+        <p>Egal ob Einsteiger, Hobbyspieler oder Turnierprofi. Tippe auf ein Angebot, um mehr zu erfahren.</p>
       </header>
 
       <div class="bento">
-        <figure class="bento__photo reveal">
+        <a class="bento__photo reveal" href="#anmeldung" data-sportision>
           <img src="img/kurse.webp" alt="Kursgruppe auf der Tennisbase-Anlage" width="900" height="600" loading="lazy">
-          <figcaption>Kurse &amp; Camps<span>für Kinder, Jugendliche und Erwachsene</span></figcaption>
-        </figure>
-        <article class="tile reveal"><span class="tile__no">01</span><h3>Einzeltraining</h3><p>Volle Aufmerksamkeit für deine Technik, Taktik und Ziele. Termine individuell nach Vereinbarung.</p></article>
-        <article class="tile reveal"><span class="tile__no">02</span><h3>Gruppentraining</h3><p>In 2er-, 3er- oder 4er-Gruppen mit festen Terminen pro Woche. Mehr Spielpraxis, günstiger Preis.</p></article>
-        <article class="tile reveal"><span class="tile__no">03</span><h3>Kinder &amp; Jugend</h3><p>Spielerischer Einstieg und gezielte Förderung im Leistungssport. Wir sind BTV-Partner bei der Talentsuche.</p></article>
-        <article class="tile reveal"><span class="tile__no">04</span><h3>Leistungssport</h3><p>Turnierbetreuung für Jungprofis und Profis, inklusive Videoanalyse und Mentaltraining.</p></article>
-        <article class="tile tile--wide reveal"><span class="tile__no">05</span><h3>Athletik</h3><p>Tennisspezifische Athletik, Prävention, Belastungssteuerung und Ernährungsberatung.</p></article>
+          <span class="bento__cap">Kurse &amp; Camps<span>Aktuelle Termine auf Sportision ↗</span></span>
+        </a>
+
+        <button class="tile reveal" type="button" data-open="d-einzel">
+          <span class="tile__no">01</span>
+          <span class="tile__tag">1 : 1</span>
+          <h3>Einzeltraining</h3>
+          <p>Personal Training: ein Trainer, nur du. Volle Aufmerksamkeit für deine Ziele.</p>
+          <span class="tile__more">Mehr erfahren <i aria-hidden="true">+</i></span>
+        </button>
+        <button class="tile reveal" type="button" data-open="d-gruppe">
+          <span class="tile__no">02</span>
+          <span class="tile__tag">2–4 Spieler</span>
+          <h3>Gruppentraining</h3>
+          <p>Wir finden für dich passende Spielpartner auf deinem Level.</p>
+          <span class="tile__more">Mehr erfahren <i aria-hidden="true">+</i></span>
+        </button>
+        <button class="tile reveal" type="button" data-open="d-kids">
+          <span class="tile__no">03</span>
+          <span class="tile__tag">Kids &amp; Teens</span>
+          <h3>Kinder &amp; Jugend</h3>
+          <p>Spielerischer Einstieg und gezielte Förderung bis in den Leistungssport.</p>
+          <span class="tile__more">Mehr erfahren <i aria-hidden="true">+</i></span>
+        </button>
+        <button class="tile reveal" type="button" data-open="d-btv">
+          <span class="tile__no">04</span>
+          <span class="tile__tag">BTV-Partner</span>
+          <h3>Leistungssport &amp; Talentsichtung</h3>
+          <p>Turnierbetreuung, Mentaltraining und Talentsichtung für den BTV.</p>
+          <span class="tile__more">Mehr erfahren <i aria-hidden="true">+</i></span>
+        </button>
+        <button class="tile tile--wide reveal" type="button" data-open="d-athletik">
+          <span class="tile__no">05</span>
+          <span class="tile__tag">Tennis + Athletik</span>
+          <h3>Athletiktraining</h3>
+          <p>Mit Athletiktrainer Stephan Seeck, auf Wunsch direkt kombiniert mit deiner Tennisstunde.</p>
+          <span class="tile__more">Mehr erfahren <i aria-hidden="true">+</i></span>
+        </button>
       </div>
     </div>
   </section>
 
   <!-- PREISE -->
-  <section class="section section--light" id="preise">
+  <section class="section section--white" id="preise">
     <div class="wrap">
       <header class="section__head reveal">
         <p class="eyebrow">02 — Preise</p>
-        <h2>Transparent &amp; fair</h2>
+        <h2>Transparent <span class="hl">&amp; fair</span></h2>
         <p>Alle Preise pro Person für 60 Minuten. Gruppentraining zu festen Terminen pro Woche.</p>
       </header>
 
@@ -134,7 +168,7 @@
       <div class="price-panel" role="tabpanel" id="p-a" aria-labelledby="t-a">
         <p class="price-panel__note">Marc Sieber · DTB-A-Lizenz · Leistungssport, Jungprofis &amp; Profis</p>
         <div class="prices">
-          <div class="price price--hero"><span>Einzel</span><strong>52<sup>€</sup></strong></div>
+          <div class="price price--hero"><span>Einzel · 1:1</span><strong>52<sup>€</sup></strong></div>
           <div class="price"><span>2er-Gruppe</span><strong>27<sup>€</sup></strong></div>
           <div class="price"><span>3er-Gruppe</span><strong>19<sup>€</sup></strong></div>
           <div class="price"><span>4er-Gruppe</span><strong>15<sup>€</sup></strong></div>
@@ -143,7 +177,7 @@
       <div class="price-panel" role="tabpanel" id="p-b" aria-labelledby="t-b" hidden>
         <p class="price-panel__note">B-Trainer · Leistungs- und Breitensport, Erwachsene, Kinder &amp; Jugend</p>
         <div class="prices">
-          <div class="price price--hero"><span>Einzel</span><strong>45<sup>€</sup></strong></div>
+          <div class="price price--hero"><span>Einzel · 1:1</span><strong>45<sup>€</sup></strong></div>
           <div class="price"><span>2er-Gruppe</span><strong>25<sup>€</sup></strong></div>
           <div class="price"><span>3er-Gruppe</span><strong>17<sup>€</sup></strong></div>
           <div class="price"><span>4er-Gruppe</span><strong>13<sup>€</sup></strong></div>
@@ -152,7 +186,7 @@
       <div class="price-panel" role="tabpanel" id="p-c" aria-labelledby="t-c" hidden>
         <p class="price-panel__note">C-Trainer · Breitensport, Erwachsene, Kinder &amp; Jugend</p>
         <div class="prices">
-          <div class="price price--hero"><span>Einzel</span><strong>40<sup>€</sup></strong></div>
+          <div class="price price--hero"><span>Einzel · 1:1</span><strong>40<sup>€</sup></strong></div>
           <div class="price"><span>2er-Gruppe</span><strong>22<sup>€</sup></strong></div>
           <div class="price"><span>3er-Gruppe</span><strong>15<sup>€</sup></strong></div>
           <div class="price"><span>4er-Gruppe</span><strong>12<sup>€</sup></strong></div>
@@ -213,11 +247,12 @@
         <div class="coach__body">
           <p class="eyebrow">Cheftrainer &amp; Inhaber</p>
           <h3>Marc Sieber</h3>
-          <p>Elf Jahre Tennisprofi auf der ATP- und ITF-Tour, beste Weltranglistenposition 236. Heute DTB-A-Trainer, ATP-zertifizierter International Coach und staatlich geprüfter Sportmentaltrainer.</p>
+          <p>Elf Jahre Tennisprofi auf der ATP- und ITF-Tour, beste Weltranglistenposition 236. Heute DTB-A-Trainer, ATP-zertifizierter International Coach, staatlich geprüfter Sportmentaltrainer und BTV-Partnertrainer für die Talentsichtung.</p>
           <ul class="chips">
             <li>5× Deutscher Jugendmeister</li>
             <li>13 Future-Titel</li>
             <li>Vizeweltmeister H35</li>
+            <li>BTV-Partnertrainer</li>
           </ul>
         </div>
       </article>
@@ -248,7 +283,7 @@
         </article>
         <article class="member reveal">
           <div class="member__img"><img src="img/stephan-seeck.webp" alt="Stephan Seeck" width="480" height="480" loading="lazy"></div>
-          <h3>Stephan Seeck</h3><p class="tag">Athletiktrainer</p>
+          <h3>Stephan Seeck</h3><p class="tag">Athletiktrainer (extern)</p>
           <p>Staatl. geprüfter Sportlehrer (TU München), Junioren-Weltmeister im Viererbob.</p>
         </article>
       </div>
@@ -256,7 +291,7 @@
   </section>
 
   <!-- ANLAGE -->
-  <section class="section anlage-sec" id="anlage">
+  <section class="section section--white" id="anlage">
     <div class="wrap">
       <header class="section__head reveal">
         <p class="eyebrow">05 — Anlage</p>
@@ -281,11 +316,11 @@
   </section>
 
   <!-- SHOP & PADEL -->
-  <section class="section section--line" id="mehr">
+  <section class="section" id="mehr">
     <div class="wrap">
       <header class="section__head reveal">
         <p class="eyebrow">06 — Mehr als Tennis</p>
-        <h2>Shop &amp; <span class="hl">Padel</span></h2>
+        <h2>Shop <span class="hl">&amp; Padel</span></h2>
       </header>
       <div class="more">
         <a class="more__card more__card--shop reveal" href="https://the-tennisbase.com" target="_blank" rel="noopener">
@@ -306,7 +341,7 @@
   </section>
 
   <!-- KONTAKT -->
-  <section class="section section--line" id="kontakt">
+  <section class="section section--white" id="kontakt">
     <div class="wrap contact">
       <div class="reveal">
         <p class="eyebrow">07 — Kontakt</p>
@@ -317,7 +352,7 @@
         </ul>
         <ul class="social">
           <li><a href="https://www.instagram.com/the_tennisbase/" target="_blank" rel="noopener">Instagram ↗</a></li>
-          <li><a href="https://www.facebook.com/tennisbaseschiesslsieber" target="_blank" rel="noopener">Facebook ↗</a></li>
+          <li><a href="https://www.tiktok.com/@the_tennisbase" target="_blank" rel="noopener">TikTok ↗</a></li>
           <li><a href="https://www.youtube.com/channel/UC_GHGi67MRZkBlMO9h6zQ8g" target="_blank" rel="noopener">YouTube ↗</a></li>
         </ul>
       </div>
@@ -331,21 +366,116 @@
           <label>Telefon <em>(optional)</em><input type="tel" name="telefon" autocomplete="tel"></label>
         </div>
         <label>Worum geht's?
-          <select name="thema">
-            <option>Trainerstunde</option>
-            <option>Kurs oder Camp</option>
+          <select name="thema" id="thema">
+            <option>Einzeltraining (1:1)</option>
+            <option>Gruppentraining (2–4 Spieler)</option>
             <option>Kinder- und Jugendtraining</option>
+            <option>Leistungssport / Talentsichtung</option>
+            <option>Athletiktraining</option>
             <option>Schläger-Service</option>
             <option>Sonstiges</option>
           </select>
         </label>
         <label>Nachricht<textarea name="nachricht" rows="4" required></textarea></label>
         <label class="check"><input type="checkbox" name="datenschutz" required> <span>Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Beantwortung der Anfrage einverstanden.</span></label>
-        <button class="btn btn--accent btn--block btn--lg" type="submit">Anfrage senden <i aria-hidden="true">→</i></button>
+        <button class="btn btn--dark btn--block btn--lg" type="submit">Anfrage senden <i aria-hidden="true">→</i></button>
       </form>
     </div>
   </section>
 </main>
+
+<!-- ============ DETAIL-FENSTER ZU DEN ANGEBOTEN ============ -->
+<dialog class="sheet" id="d-einzel" aria-labelledby="d-einzel-t">
+  <button class="sheet__close" type="button" data-close aria-label="Schließen">×</button>
+  <p class="eyebrow">Angebot 01 · 1:1</p>
+  <h3 id="d-einzel-t">Einzeltraining <span class="hl">Personal Training</span></h3>
+  <p class="sheet__lead">Ein Trainer, ein Spieler, eine Stunde. Die ganze Stunde dreht sich nur um dich und deine Ziele.</p>
+  <ul class="ticks">
+    <li>Technik gezielt verbessern, Schlag für Schlag</li>
+    <li>Taktik und Spielverständnis für Match und Turnier</li>
+    <li>Ideal für schnelle Fortschritte, Wiedereinstieg oder Turniervorbereitung</li>
+    <li>Termine flexibel nach Absprache</li>
+  </ul>
+  <div class="sheet__prices"><span>Cheftrainer <b>52 €</b></span><span>B-Trainer <b>45 €</b></span><span>C-Trainer <b>40 €</b></span></div>
+  <div class="sheet__cta">
+    <a class="btn btn--dark" href="#kontakt" data-sportision>Jetzt buchen <i aria-hidden="true">↗</i></a>
+    <a class="btn btn--line" href="#kontakt" data-ask="Einzeltraining (1:1)">Anfragen</a>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-gruppe" aria-labelledby="d-gruppe-t">
+  <button class="sheet__close" type="button" data-close aria-label="Schließen">×</button>
+  <p class="eyebrow">Angebot 02 · 2 bis 4 Spieler</p>
+  <h3 id="d-gruppe-t">Gruppentraining <span class="hl">mit passenden Partnern</span></h3>
+  <p class="sheet__lead">Gemeinsam trainieren macht Spaß und ist günstiger. Wir suchen für dich passende Spielpartner auf einem ähnlichen Level.</p>
+  <div class="why">
+    <b>Warum höchstens 4 Spieler?</b>
+    <p>Im Tennis dürfen die Spielstärken nicht zu weit auseinanderliegen, sonst profitiert keiner richtig. Je größer die Gruppe, desto schwieriger wird es, eine homogene Gruppe zu bilden. Deshalb trainieren bei uns maximal 4 Spieler pro Stunde, damit jeder genug Ballkontakte bekommt.</p>
+  </div>
+  <ul class="ticks">
+    <li>Feste Termine pro Woche</li>
+    <li>Gruppe schon komplett? Bring deine Partner einfach mit.</li>
+  </ul>
+  <div class="sheet__prices"><span>2er ab <b>22 €</b></span><span>3er ab <b>15 €</b></span><span>4er ab <b>12 €</b></span></div>
+  <p class="sheet__small">Preis pro Person und Stunde, je nach Trainerkategorie.</p>
+  <div class="sheet__cta">
+    <a class="btn btn--dark" href="#kontakt" data-sportision>Jetzt buchen <i aria-hidden="true">↗</i></a>
+    <a class="btn btn--line" href="#kontakt" data-ask="Gruppentraining (2–4 Spieler)">Partner suchen lassen</a>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-kids" aria-labelledby="d-kids-t">
+  <button class="sheet__close" type="button" data-close aria-label="Schließen">×</button>
+  <p class="eyebrow">Angebot 03 · Kids &amp; Teens</p>
+  <h3 id="d-kids-t">Kinder <span class="hl">&amp; Jugend</span></h3>
+  <p class="sheet__lead">Vom ersten Ballgefühl bis zum Turnierspieler. Wir fördern Kinder und Jugendliche sportlich und charakterlich.</p>
+  <ul class="ticks">
+    <li>Spielerischer Einstieg mit Spaß am Sport</li>
+    <li>Gruppen nach Alter und Spielstärke, höchstens 4 Kinder</li>
+    <li>Gezielte Förderung bis in den Leistungssport</li>
+    <li>Ferien-Camps für Kinder und Jugendliche</li>
+  </ul>
+  <div class="sheet__cta">
+    <a class="btn btn--dark" href="#kontakt" data-sportision>Kurse ansehen <i aria-hidden="true">↗</i></a>
+    <a class="btn btn--line" href="#kontakt" data-ask="Kinder- und Jugendtraining">Anfragen</a>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-btv" aria-labelledby="d-btv-t">
+  <button class="sheet__close" type="button" data-close aria-label="Schließen">×</button>
+  <p class="eyebrow">Angebot 04 · BTV-Partner</p>
+  <h3 id="d-btv-t">Leistungssport <span class="hl">&amp; Talentsichtung</span></h3>
+  <p class="sheet__lead">Marc Sieber ist BTV-Partnertrainer für die Talentsuche. Er sichtet Talente für den Bayerischen Tennis-Verband und begleitet sie auf ihrem Weg.</p>
+  <ul class="ticks">
+    <li>Talentsichtung für den Bayerischen Tennis-Verband (BTV)</li>
+    <li>Leistungstraining für Jugendliche, Jungprofis und Profis</li>
+    <li>Turnierplanung und -betreuung, auch auf ITF- und ATP-Ebene</li>
+    <li>Videoanalyse und Sportmentaltraining</li>
+    <li>Entwicklungs- und Vermarktungsberatung für Jungprofis</li>
+  </ul>
+  <div class="sheet__cta">
+    <a class="btn btn--dark" href="#kontakt" data-ask="Leistungssport / Talentsichtung">Talent vorstellen</a>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-athletik" aria-labelledby="d-athletik-t">
+  <button class="sheet__close" type="button" data-close aria-label="Schließen">×</button>
+  <p class="eyebrow">Angebot 05 · Tennis + Athletik</p>
+  <h3 id="d-athletik-t">Athletiktraining <span class="hl">mit Stephan Seeck</span></h3>
+  <p class="sheet__lead">Das Athletiktraining findet extern bei unserem Athletiktrainer Stephan Seeck statt, eng abgestimmt mit deinem Tennistraining.</p>
+  <div class="combo" aria-label="Kombi-Training">
+    <span>Athletik</span><i aria-hidden="true">⇄</i><span>Tennis</span>
+  </div>
+  <p class="sheet__small sheet__small--center">Erst Athletik, dann Tennis, oder umgekehrt: alles in einem Rutsch.</p>
+  <ul class="ticks">
+    <li>Tennisspezifisches Athletik- und Konditionstraining</li>
+    <li>Verletzungsprävention und Belastungssteuerung</li>
+    <li>Ernährungsberatung</li>
+  </ul>
+  <div class="sheet__cta">
+    <a class="btn btn--dark" href="#kontakt" data-ask="Athletiktraining">Kombi anfragen</a>
+  </div>
+</dialog>
 
 <footer class="footer">
   <div class="wrap">

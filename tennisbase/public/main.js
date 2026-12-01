@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ticking = true;
       requestAnimationFrame(() => {
         const y = window.scrollY;
-        if (y < window.innerHeight * 1.2) px.style.transform = `translate3d(0, ${y * +px.dataset.parallax}px, 0)`;
+        if (y < window.innerHeight * 1.2) px.style.translate = `0 ${y * +px.dataset.parallax}px`;
         ticking = false;
       });
     }, { passive: true });
@@ -135,6 +135,29 @@ document.addEventListener("DOMContentLoaded", () => {
   movePill(current());
   window.addEventListener("resize", () => movePill(current()));
   document.fonts?.ready.then(() => movePill(current()));
+
+  // --- Detail-Fenster der Angebote ---
+  const openers = document.querySelectorAll("[data-open]");
+  openers.forEach((btn) => btn.addEventListener("click", () => {
+    const d = document.getElementById(btn.dataset.open);
+    if (!d) return;
+    if (typeof d.showModal === "function") d.showModal(); else d.setAttribute("open", "");
+  }));
+  document.querySelectorAll("dialog.sheet").forEach((d) => {
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+    d.querySelectorAll("[data-close]").forEach((b) => b.addEventListener("click", () => d.close()));
+    // Links im Fenster: Fenster schließen, dann ggf. weiter
+    d.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => d.close()));
+  });
+
+  // "Anfragen" im Fenster: Thema im Formular vorauswählen
+  const thema = document.getElementById("thema");
+  document.querySelectorAll("[data-ask]").forEach((a) => a.addEventListener("click", () => {
+    if (!thema) return;
+    const opt = [...thema.options].find((o) => o.text === a.dataset.ask);
+    if (opt) thema.value = opt.value;
+    setTimeout(() => document.querySelector('#kontakt textarea')?.focus({ preventScroll: true }), 700);
+  }));
 
   // --- Jahr im Footer ---
   document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
