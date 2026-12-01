@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "",
+  "title": "Tennis-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Boom Team<br>2024",
+    "oldLabel": "UVP 230,00 €", "price": 99.99, "stock": "Nur noch 1 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-43%", "brand": "Head · Limited Edition", "name": "SBN Hoodie",
+    "oldLabel": "UVP 65,00 €", "price": 36.99 },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-40%", "brand": "Tourna · Overgrips", "name": "Grip XL Blau<br>10er-Pack",
+    "oldLabel": "UVP 30,90 €", "price": 18.69 },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
+    "oldLabel": "UVP 40,00 €", "price": 24.99, "stock": "Nur noch 3 Stück verfügbar" }
+ ]
+}
