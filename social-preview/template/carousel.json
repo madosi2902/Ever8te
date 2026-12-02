@@ -1,20 +1,49 @@
 {
  "common": {
-  "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
-  "title": "Black Friday",
+  "label": "Angebot des Tages",
+  "title": "Top-Deals",
   "cta": "Jetzt sichern",
-  "code": "BLACK10",
-  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr."
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
  },
  "slides": [
-  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
-    "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
-    "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
-  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#ffffff",
+   "badge": "-54%",
+   "brand": "Head · Tennisschläger",
+   "name": "Boom MP<br>2024",
+   "oldLabel": "UVP 260,00 €",
+   "price": 119.99,
+   "stock": "Nur noch 3 Stück verfügbar"
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-50%",
+   "brand": "Head · Saitenset 12 m",
+   "name": "Hawk Touch<br>1.25 mm",
+   "oldLabel": "UVP 20,00 €",
+   "price": 9.99
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#fefefe",
+   "badge": "-47%",
+   "brand": "Head · Schuh Gr. 44,5",
+   "name": "Revolt Pro<br>4.0 Clay",
+   "oldLabel": "UVP 160,00 €",
+   "price": 85.0,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#ffffff",
+   "badge": "-43%",
+   "brand": "Head · T-Shirt Herren",
+   "name": "Club Ivan<br>Rot · Gr. L",
+   "oldLabel": "UVP 30,00 €",
+   "price": 16.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  }
  ]
 }
