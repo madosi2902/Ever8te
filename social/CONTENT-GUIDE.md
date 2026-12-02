@@ -64,7 +64,7 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
@@ -114,7 +114,7 @@ Offene Ideen (abhaken, wenn verwendet):
 
 **Lern-Backlog** (abhaken, wenn verwendet; K = Karussell, L = Lern-Clip):
 - [x] K · Seitenwechsel: 90 Sekunden richtig nutzen (`k01_seitenwechsel`, 30.11.2026)
-- [ ] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts)
+- [x] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts) (`11_splitstep`, 02.12.2026)
 - [ ] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet
 - [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
 - [ ] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung
