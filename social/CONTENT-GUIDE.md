@@ -119,7 +119,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
 - [ ] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung
 - [ ] K · Aufschlag: Konstanter Ballwurf in 3 Schritten
-- [ ] K · Tiebreak-Regeln erklärt (Aufschlagwechsel 1-2-2, Seitenwechsel alle 6 Punkte, Sieg mit 7 und 2 Vorsprung)
+- [x] K · Tiebreak-Regeln erklärt (Aufschlagwechsel 1-2-2, Seitenwechsel alle 6 Punkte, Sieg mit 7 und 2 Vorsprung) (`k02_tiebreak`, 03.12.2026)
 - [ ] K · Match-Tiebreak bis 10 (wann im Verein üblich, gleiche Regeln wie Tiebreak)
 - [ ] K · Ball auf der Linie: Wann ist er gut? (jede Berührung der Linie zählt als gut)
 - [ ] K · Let beim Aufschlag: Was gilt?
