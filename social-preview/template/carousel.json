@@ -1,0 +1,18 @@
+{
+ "common": {
+  "label": "Angebot des Tages",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-54%", "brand": "Head · Tennisschläger", "name": "Speed Team<br>2024",
+    "oldLabel": "UVP 250,00 €", "price": 114.99, "stock": "Nur noch 1 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-50%", "brand": "Head · Saitenset 12 m", "name": "Hawk<br>1.25 mm",
+    "oldLabel": "UVP 20,00 €", "price": 9.95 },
+  { "image": "img/product-3.png", "cardBg": "#fefefe", "badge": "-39%", "brand": "Tourna · Overgrips", "name": "Tac XL<br>10er-Pack",
+    "oldLabel": "UVP 30,50 €", "price": 18.69 },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
+    "oldLabel": "UVP 160,00 €", "price": 99.99, "stock": "Nur noch 1 Stück verfügbar" }
+ ]
+}
