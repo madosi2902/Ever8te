@@ -1,0 +1,18 @@
+{
+ "common": {
+  "label": "Angebot des Tages",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#fefefe", "badge": "-45%", "brand": "Head · Tennisschläger", "name": "Extreme Pro<br>2026",
+    "oldLabel": "UVP 300,00 €", "price": 164.99, "stock": "Nur noch 4 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>1.25 mm",
+    "oldLabel": "UVP 330,00 €", "price": 184.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-39%", "brand": "Tourna · Overgrips", "name": "Tuff XL<br>10er-Pack",
+    "oldLabel": "UVP 32,50 €", "price": 19.90, "stock": "Nur noch 5 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-37%", "brand": "Head · Tanktop Damen", "name": "Club 25 Tech<br>Rot/Weiß",
+    "oldLabel": "UVP 35,00 €", "price": 21.99 }
+ ]
+}
