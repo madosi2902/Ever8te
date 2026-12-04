@@ -64,7 +64,7 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
@@ -77,7 +77,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] **Medenspiel-Sonntag:** 8 Uhr Treffpunkt, Vereinsheim, 3 Einzel und 1 Doppel.
 - [x] **Trainer sagt „noch 3 Bälle“:** Es werden 300.
 - [ ] **Hallensaison vs. Sommer:** Split-Screen Winterhalle und Sandplatz-Hitze.
-- [ ] **Netzroller-Glück:** Netzroller, Ball tänzelt auf der Netzkante, die 8 wird zur Waage.
+- [x] **Netzroller-Glück:** Netzroller, Ball tänzelt auf der Netzkante, die 8 wird zur Waage. (12_netzroller, 04.12.2026)
 - [ ] **Shaker-ASMR:** Pulver rein, schütteln, „pling“. Ruhiger Clip, nur Sound und Linien.
 - [ ] **Packliste Turniertasche:** Schläger, Griffbänder, Bälle … der Shaker kommt zuerst rein.
 - [ ] **Tiebreak-Nerven:** 6:6 im Tiebreak, Herzschlag-Sound, Kamera zoomt auf die Augen.
