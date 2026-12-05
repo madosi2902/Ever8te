@@ -38,7 +38,7 @@
     var old=document.getElementById('cookiebar');if(old){old.hidden=false;return}
     var d=document.createElement('div');d.id='cookiebar';d.className='cookiebar';
     d.setAttribute('role','dialog');d.setAttribute('aria-label','Cookie-Einstellungen');
-    d.innerHTML='<p>Wir nutzen Cookies von Google Ads, um zu messen, ob unsere Werbung wirkt (Datenübertragung auch in die USA). <a href="/datenschutz#google-ads">Details</a></p>'+
+    d.innerHTML='<p>Hilf uns mit einem Klick: Dürfen wir Google-Ads-Cookies nutzen, um zu sehen, welche Werbung ankommt? <a href="/datenschutz#google-ads">Details</a></p>'+
       '<div class="cookiebar-btns"><button type="button" class="btn small-btn" data-c="denied"><span>Ablehnen</span></button><button type="button" class="btn small-btn" data-c="granted"><span>Akzeptieren</span></button></div>';
     d.addEventListener('click',function(e){
       var b=e.target.closest('[data-c]');if(!b){return}
