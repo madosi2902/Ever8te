@@ -5,7 +5,7 @@
   var AW='AW-313395165';
   // Conversion-Label für „Klick auf Jetzt kaufen“ (Google Ads → Conversions → Tag einrichten,
   // Teil nach dem Schrägstrich in send_to). Leer = es wird nur das Ereignis begin_checkout gesendet.
-  var CLICK_LABEL='';
+  var CLICK_LABEL='mmHZCKyL1cUdEN2PuJUB';
   var KEY='e8-consent',loaded=false;
 
   window.dataLayer=window.dataLayer||[];
