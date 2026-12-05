@@ -378,3 +378,10 @@ footer .legal a{color:inherit}
 .rv-list figcaption{display:flex;flex-direction:column;gap:2px}
 .reviews a{color:inherit;text-underline-offset:3px}
 @media (max-width:820px){.rv-list{grid-template-columns:minmax(0,1fr)}}
+/* Cookie-Banner (Google Ads Einwilligung) */
+.cookiebar{position:fixed;z-index:200;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:640px;margin-inline:auto;background:var(--panel-2);color:var(--text);border:1px solid rgba(244,239,232,.18);padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-family:var(--body);font-size:.92rem;line-height:1.5}
+.cookiebar p{margin:0 0 14px}
+.cookiebar a{color:var(--magenta)}
+.cookiebar-btns{display:flex;gap:12px;flex-wrap:wrap}
+.cookiebar-btns .btn{flex:1 1 140px}
+.cookiebar-btns [data-c="denied"]{background:var(--line)}
