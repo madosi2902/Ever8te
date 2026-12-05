@@ -127,7 +127,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] K · Padel: Aufschlag-Regeln (unter Hüfthöhe, nach dem Aufprall, diagonal)
 - [ ] L · Padel: Bandeja vs. Smash (wann welcher Schlag)
 - [ ] K · Doppel: Wer nimmt den Ball durch die Mitte?
-- [ ] K · Griffband wechseln in 6 Schritten
+- [x] K · Griffband wechseln in 6 Schritten (`k03_griffband`, 05.12.2026)
 - [ ] K · Turniertasche: Die Checkliste
 - [ ] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen)
 - [ ] K · Trinken über ein langes Match planen (nur mit Fakten vom Match-Rechner auf ever8te.de)
