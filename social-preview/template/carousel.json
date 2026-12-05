@@ -1,0 +1,18 @@
+{
+ "common": {
+  "label": "Angebot des Tages",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-45%", "brand": "Head · Tennisschläger", "name": "Speed Pro<br>Legend 2025",
+    "oldLabel": "UVP 300,00 €", "price": 164.99 },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Tourna · Overgrips", "name": "Mega Tac<br>10er-Pack",
+    "oldLabel": "UVP 32,50 €", "price": 19.99 },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-37%", "brand": "Luxilon · 200 m Rolle", "name": "Original<br>1.30 mm",
+    "oldLabel": "UVP 260,00 €", "price": 162.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-35%", "brand": "Head · Kinderschläger", "name": "Paw Patrol<br>23 (6–8 J.)",
+    "oldLabel": "UVP 40,00 €", "price": 25.99 }
+ ]
+}
