@@ -1,0 +1,18 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "title": "Tennis-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#f1f1f1", "badge": "-45%", "brand": "Head · Tennisschläger", "name": "Extreme<br>MPL 2026",
+    "oldLabel": "UVP 260,00 €", "price": 142.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-43%", "brand": "Tourna · Overgrips", "name": "Grip Padel<br>3er-Pack",
+    "oldLabel": "UVP 10,49 €", "price": 5.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-37%", "brand": "Head · Mädchen", "name": "Club 22<br>Tanktop",
+    "oldLabel": "UVP 35,00 €", "price": 21.99, "stock": "Nur noch 4 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-36%", "brand": "Head · Kinderrucksack", "name": "Paw Patrol<br>Pink",
+    "oldLabel": "UVP 55,00 €", "price": 34.99 }
+ ]
+}
