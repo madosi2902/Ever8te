@@ -115,7 +115,7 @@ Offene Ideen (abhaken, wenn verwendet):
 **Lern-Backlog** (abhaken, wenn verwendet; K = Karussell, L = Lern-Clip):
 - [x] K · Seitenwechsel: 90 Sekunden richtig nutzen (`k01_seitenwechsel`, 30.11.2026)
 - [x] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts) (`11_splitstep`, 02.12.2026)
-- [ ] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet
+- [x] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet (`k04_kontinentalgriff`, 07.12.2026)
 - [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
 - [ ] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung
 - [ ] K · Aufschlag: Konstanter Ballwurf in 3 Schritten
