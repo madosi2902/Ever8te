@@ -1,0 +1,49 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "title": "Tagesdeals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#ffffff",
+   "badge": "-43%",
+   "brand": "Head · Tennisschläger",
+   "name": "Boom MP<br>Alternate 2024",
+   "oldLabel": "UVP 230,00 €",
+   "price": 129.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-38%",
+   "brand": "Tourna · Griffband",
+   "name": "Genuine<br>Leather Grip",
+   "oldLabel": "UVP 25,49 €",
+   "price": 15.89,
+   "stock": "Nur noch 3 Stück verfügbar"
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#ffffff",
+   "badge": "-33%",
+   "brand": "Head · Cap",
+   "name": "Five Panel<br>Tour Cap",
+   "oldLabel": "UVP 30,00 €",
+   "price": 19.99
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#ffffff",
+   "badge": "-33%",
+   "brand": "Head · Kinderschläger",
+   "name": "Gravity<br>Junior",
+   "oldLabel": "UVP 120,00 €",
+   "price": 79.99,
+   "stock": "Nur noch 2 Stück verfügbar"
+  }
+ ]
+}
