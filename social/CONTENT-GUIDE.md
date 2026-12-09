@@ -64,7 +64,7 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
@@ -117,7 +117,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [x] L · Split-Step: wann genau springen? (zu früh / zu spät / richtig, Moment des gegnerischen Treffpunkts) (`11_splitstep`, 02.12.2026)
 - [x] K · Kontinentalgriff: Wofür (Aufschlag, Volley, Smash, Slice) und wie man ihn findet (`k04_kontinentalgriff`, 07.12.2026)
 - [ ] K · 5 Gründe für Cross (Netz in der Mitte niedriger, längere Diagonale, Winkel, Zeit, Sicherheit)
-- [ ] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung
+- [x] L · Volley: Blocken statt Schlagen, kurze Ausholbewegung (`15_volley`, 09.12.2026)
 - [ ] K · Aufschlag: Konstanter Ballwurf in 3 Schritten
 - [x] K · Tiebreak-Regeln erklärt (Aufschlagwechsel 1-2-2, Seitenwechsel alle 6 Punkte, Sieg mit 7 und 2 Vorsprung) (`k02_tiebreak`, 03.12.2026)
 - [ ] K · Match-Tiebreak bis 10 (wann im Verein üblich, gleiche Regeln wie Tiebreak)
