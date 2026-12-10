@@ -1,0 +1,51 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange der Vorrat reicht",
+  "title": "Tagesdeals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#ffffff",
+   "badge": "-42%",
+   "brand": "Head · Tennisschläger",
+   "name": "Radical Team<br>2025",
+   "oldLabel": "UVP 250,00 €",
+   "price": 144.99,
+   "stock": "Nur noch 3 Stück verfügbar"
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-34%",
+   "brand": "Head · Basisgriffband",
+   "name": "Hydrosorb<br>Pro",
+   "oldLabel": "UVP 9,00 €",
+   "price": 5.95,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#bbb8b3",
+   "badge": "-31%",
+   "brand": "Head · Padel-Deko",
+   "name": "Padel Miniatur<br>Schläger",
+   "oldLabel": "UVP 35,00 €",
+   "price": 23.99,
+   "stock": "Nur noch 5 Stück verfügbar"
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#ffffff",
+   "badge": "-31%",
+   "brand": "Signum Pro · 200 m",
+   "name": "Tornado<br>1.23 mm",
+   "oldLabel": "UVP 99,99 €",
+   "price": 68.99,
+   "stock": "Nur noch 3 Stück verfügbar"
+  }
+ ]
+}
