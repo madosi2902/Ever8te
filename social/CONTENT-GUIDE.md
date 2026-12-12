@@ -128,7 +128,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] L · Padel: Bandeja vs. Smash (wann welcher Schlag)
 - [ ] K · Doppel: Wer nimmt den Ball durch die Mitte?
 - [x] K · Griffband wechseln in 6 Schritten (`k03_griffband`, 05.12.2026)
-- [ ] K · Turniertasche: Die Checkliste
+- [x] K · Turniertasche: Die Checkliste (`k06_turniertasche`, 12.12.2026)
 - [ ] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen)
 - [ ] K · Trinken über ein langes Match planen (nur mit Fakten vom Match-Rechner auf ever8te.de)
 - [ ] L · Return: Position und erste Bewegung
