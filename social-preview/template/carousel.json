@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-41%", "brand": "Head · Tennisschläger", "name": "Gravity MP L<br>2025",
+    "oldLabel": "UVP 250,00 €", "price": 146.99, "stock": "Nur noch 1 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-30%", "brand": "Head · Herren-Shirt", "name": "Club 25<br>Tech T-Shirt",
+    "oldLabel": "UVP 40,00 €", "price": 27.99, "stock": "Nur noch 4 Stück in Gr. XL" },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-30%", "brand": "Tourna · Overgrips", "name": "Tuff XL Blau<br>3er-Pack",
+    "oldLabel": "UVP 10,95 €", "price": 7.69 },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-29%", "brand": "Head · Kinderschläger", "name": "Paw Patrol<br>19 · 2–4 J.",
+    "oldLabel": "UVP 35,00 €", "price": 24.99 }
+ ]
+}
