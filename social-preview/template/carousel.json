@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-41%", "brand": "Head · Tennisschläger", "name": "Speed Tour<br>2026",
+    "oldLabel": "UVP 280,00 €", "price": 164.99, "stock": "Nur noch 3 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-33%", "brand": "Head · Overgrips", "name": "Xtreme Soft<br>30er-Pack",
+    "oldLabel": "UVP 60,00 €", "price": 39.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-30%", "brand": "Head · Dämpfer", "name": "Pro<br>Dämpfer",
+    "oldLabel": "UVP 7,00 €", "price": 4.89 },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-29%", "brand": "Head · Jungen-Shirt", "name": "Club Tech<br>T-Shirt 2025",
+    "oldLabel": "UVP 35,00 €", "price": 24.99 }
+ ]
+}
