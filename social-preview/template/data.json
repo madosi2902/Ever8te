@@ -1,0 +1,16 @@
+{
+ "label": "Angebot des Tages",
+ "eyebrow": "Nur bis Montag, 30.11.",
+ "title": "Black Friday",
+ "image": "img/product.png",
+ "badge": "-45%",
+ "brand": "Tourna · Overgrips",
+ "name": "Tac XL<br>30er-Pack",
+ "oldLabel": "UVP 81,90 €",
+ "price": 45.39,
+ "code": "BLACK10",
+ "codePrice": 40.85,
+ "cta": "Jetzt sichern",
+ "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr.",
+ "cardBg": "#ffffff"
+}

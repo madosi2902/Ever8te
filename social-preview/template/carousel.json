@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschläger", "name": "Boom Alt.<br>MP UL 2026",
+    "oldLabel": "UVP 230,00 €", "price": 141.99, "stock": "Nur noch 1 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-31%", "brand": "Head · Schlägertasche", "name": "Tour Racket<br>Bag XL",
+    "oldLabel": "UVP 130,00 €", "price": 89.99, "stock": "Nur noch 1 Stück verfügbar" },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-30%", "brand": "Head · Griffbänder", "name": "Xtreme Soft<br>12er-Pack",
+    "oldLabel": "UVP 25,00 €", "price": 17.49, "stock": "Nur noch 5 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-27%", "brand": "Head · Bekleidung", "name": "Performance<br>Sweatshirt",
+    "oldLabel": "UVP 150,00 €", "price": 109.00, "stock": "Nur noch 1 Stück verfügbar" }
+ ]
+}
