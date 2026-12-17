@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-43%", "brand": "Head · Tennisschläger", "name": "Speed MPL<br>2026",
+    "oldLabel": "UVP 250,00 €", "price": 142.99, "stock": "Nur noch 3 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-28%", "brand": "Head · Tennisbälle", "name": "Pro Bälle<br>4er-Dose",
+    "oldLabel": "UVP 11,00 €", "price": 7.89 },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-28%", "brand": "Head · Griffbänder", "name": "Prime Tour<br>12er-Pack",
+    "oldLabel": "UVP 25,00 €", "price": 17.99, "stock": "Nur noch 2 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-25%", "brand": "Head · Tennistasche", "name": "Tour L<br>9 Schläger",
+    "oldLabel": "UVP 100,00 €", "price": 74.99, "stock": "Nur noch 1 Stück verfügbar" }
+ ]
+}
