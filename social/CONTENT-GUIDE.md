@@ -64,12 +64,12 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19) · Boxenstopp (20).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
 - [x] **Schiedsrichter:** Der Umpire im Hochstuhl trinkt heimlich mit. „Challenge!“ wird mit dem Shaker gemacht. (18_schiedsrichter, 15.12.2026)
-- [ ] **Ballkinder-Staffel:** Die Ballkinder reichen den Shaker im Formel-1-Boxenstopp-Tempo.
+- [x] **Ballkinder-Staffel:** Die Ballkinder reichen den Shaker im Formel-1-Boxenstopp-Tempo. (20_boxenstopp, 18.12.2026)
 - [x] **Matchball abwehren:** 9 abgewehrte Matchbälle, die Anzeige zählt hoch, „KEIN ENDE IN SICHT.“
 - [ ] **Regenunterbrechung:** Alle warten, sie macht in der Pause Seilspringen mit dem Shaker im Takt.
 - [x] **Saitenriss:** Die Saite reißt, sie wechselt Schläger und Shaker im gleichen Move. (14_saitenriss, 08.12.2026)
