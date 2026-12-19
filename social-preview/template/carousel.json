@@ -1,0 +1,19 @@
+{
+ "common": {
+  "label": "Top-Deals",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
+  "cta": "Jetzt sichern",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
+ },
+ "slides": [
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-39%", "brand": "Head · Tennisschläger", "name": "Extreme MP<br>2026",
+    "oldLabel": "UVP 280,00 €", "price": 169.99, "stock": "Nur noch 5 Stück verfügbar" },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-28%", "brand": "Head · Overgrips", "name": "Prime Tour<br>3er-Pack",
+    "oldLabel": "UVP 8,00 €", "price": 5.79 },
+  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-24%", "brand": "Head · Cap", "name": "Pro Player<br>Cap Aqua",
+    "oldLabel": "UVP 25,00 €", "price": 18.99, "stock": "Nur noch 3 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-23%", "brand": "Head · Kinderschläger", "name": "Coco 21<br>(2024)",
+    "oldLabel": "UVP 30,00 €", "price": 22.99 }
+ ]
+}
