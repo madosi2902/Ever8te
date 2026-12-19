@@ -129,7 +129,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] K · Doppel: Wer nimmt den Ball durch die Mitte?
 - [x] K · Griffband wechseln in 6 Schritten (`k03_griffband`, 05.12.2026)
 - [x] K · Turniertasche: Die Checkliste (`k06_turniertasche`, 12.12.2026)
-- [ ] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen)
+- [x] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen) (`k09_aufwaermen`, 19.12.2026)
 - [ ] K · Trinken über ein langes Match planen (nur mit Fakten vom Match-Rechner auf ever8te.de)
 - [x] L · Return: Position und erste Bewegung (`19_return`, 16.12.2026)
 - [ ] K · Big Points: Routine zwischen zwei Punkten (Atmen, Saiten, Fokuswort)
