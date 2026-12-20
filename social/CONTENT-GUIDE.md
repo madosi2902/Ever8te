@@ -64,7 +64,7 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19) · Boxenstopp (20).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19) · Boxenstopp (20) · Nur zum Spaß (21).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
@@ -87,7 +87,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [ ] **Sandplatz abziehen:** Schleppnetz-Rennen nach dem Training.
 - [ ] **Lieblingsplatz-Rituale:** Linien nicht betreten, immer der gleiche Ball …
 - [ ] **Padel-Wand-Trick:** Der Ball läuft über drei Glaswände, eine pinke Linie zeigt die Bahn.
-- [ ] **Wenn der Gegner „nur zum Spaß“ sagt:** Danach Turniermodus.
+- [x] **Wenn der Gegner „nur zum Spaß“ sagt:** Danach Turniermodus. (21_nurzumspass, 20.12.2026)
 - [ ] **Saisonstart im Frühling:** erster Tag draußen, die Vögel zwitschern im Takt.
 - [ ] **Hitzewelle-Serie:** Teil 1, 2, 3 mit derselben Figur an verschiedenen Tagen.
 - [x] **Matchtiebreak um 22 Uhr:** Flutlicht geht aus, nur der pinke Shaker leuchtet. Erlaubter Gag, kein echtes Leuchten behaupten. (16_flutlicht, 11.12.2026)
