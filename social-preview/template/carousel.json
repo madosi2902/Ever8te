@@ -1,20 +1,51 @@
 {
  "common": {
   "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
-  "title": "Black Friday",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
   "cta": "Jetzt sichern",
-  "code": "BLACK10",
-  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr."
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
  },
  "slides": [
-  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
-    "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
-    "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
-  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#f5f5f5",
+   "badge": "-36%",
+   "brand": "Head · Schläger 2026",
+   "name": "Speed Pro<br>Griffstärke 3",
+   "oldLabel": "UVP 300,00 €",
+   "price": 191.99,
+   "stock": "Nur noch 3 Stück verfügbar"
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-24%",
+   "brand": "Head · Cap",
+   "name": "Performance<br>Dirty Lilac",
+   "oldLabel": "UVP 25,00 €",
+   "price": 18.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#f1f1f1",
+   "badge": "-19%",
+   "brand": "Head · Tennistasche",
+   "name": "Pro Bag L<br>„Sinner“",
+   "oldLabel": "UVP 130,00 €",
+   "price": 104.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#ffffff",
+   "badge": "-19%",
+   "brand": "Tourna · Grip-Hilfe",
+   "name": "Rosin Bag",
+   "oldLabel": "UVP 6,40 €",
+   "price": 5.19,
+   "stock": "Nur noch 5 Stück verfügbar"
+  }
  ]
 }
