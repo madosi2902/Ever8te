@@ -64,7 +64,7 @@ EVER8TE ist ein Lebensmittel. Es gelten die **EU-Health-Claims-Verordnung (VO 19
 
 ## 5. Ideen-Backlog
 
-Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19) · Boxenstopp (20) · Nur zum Spaß (21) · Bescherung (22).
+Bereits umgesetzt (in `clips/`): Satz 3 und abheben · Anime-Stufe 8 (Padel) · POV Turniertag · Ich vs. Ballmaschine · Doppelpartner klaut den Shaker · Black Week (Dialog) · Der Balltipper (07) · Noch 3 Bälle (08) · Matchball abwehren (09) · Training nach der Arbeit (10) · Lern-Clip Split-Step (11) · Netzroller beim Matchball (12) · Medenspiel-Sonntag (13) · Saitenriss (14) · Lern-Clip Volley (15) · Matchtiebreak um 22 Uhr (16) · Meiner! Deiner! (17) · Der Schiedsrichter (18) · Lern-Clip Return (19) · Boxenstopp (20) · Nur zum Spaß (21) · Bescherung (22) · Lern-Clip Bandeja oder Smash (23).
 
 Offene Ideen (abhaken, wenn verwendet):
 - [x] **Training nach der Arbeit:** Laptop zu, Schläger raus, Shaker als „Feierabend-Schalter“. (10_feierabend, 01.12.2026)
@@ -126,7 +126,7 @@ Offene Ideen (abhaken, wenn verwendet):
 - [x] K · Let beim Aufschlag: Was gilt? (`k08_let`, 17.12.2026)
 - [ ] K · Padel: Die Glaswand als Freund (Ball an der Rückwand vorbeilassen)
 - [ ] K · Padel: Aufschlag-Regeln (unter Hüfthöhe, nach dem Aufprall, diagonal)
-- [ ] L · Padel: Bandeja vs. Smash (wann welcher Schlag)
+- [x] L · Padel: Bandeja vs. Smash (wann welcher Schlag) (`23_bandeja`, 23.12.2026)
 - [ ] K · Doppel: Wer nimmt den Ball durch die Mitte?
 - [x] K · Griffband wechseln in 6 Schritten (`k03_griffband`, 05.12.2026)
 - [x] K · Turniertasche: Die Checkliste (`k06_turniertasche`, 12.12.2026)
