@@ -1,20 +1,54 @@
 {
  "common": {
   "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
-  "title": "Black Friday",
+  "eyebrow": "Code nur bis 24.12.",
+  "title": "X-Mas Deals",
   "cta": "Jetzt sichern",
-  "code": "BLACK10",
-  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr."
+  "code": "WEIHNACHT5",
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code WEIHNACHT5 gültig bis 24.12.2026, 23:59 Uhr."
  },
  "slides": [
-  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
-    "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
-    "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
-  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#ffffff",
+   "badge": "-39%",
+   "brand": "Tourna · Badminton",
+   "name": "Mega Tac<br>2er-Pack",
+   "oldLabel": "UVP 8,99 €",
+   "price": 5.49,
+   "codePrice": 5.22
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-34%",
+   "brand": "Head · Tennisschläger",
+   "name": "Extreme<br>Elite 2026",
+   "oldLabel": "UVP 160,00 €",
+   "price": 104.99,
+   "codePrice": 99.74,
+   "stock": "Nur noch 3 Stück verfügbar"
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#ffffff",
+   "badge": "-31%",
+   "brand": "Head · Geschenkidee",
+   "name": "Mini-<br>Schläger",
+   "oldLabel": "UVP 28,99 €",
+   "price": 19.89,
+   "codePrice": 18.9
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#fefefe",
+   "badge": "-20%",
+   "brand": "Tourna · Dämpfer",
+   "name": "Damp<br>5er-Pack",
+   "oldLabel": "UVP 5,50 €",
+   "price": 4.39,
+   "codePrice": 4.17,
+   "stock": "Nur noch 1 Stück verfügbar"
+  }
  ]
 }
