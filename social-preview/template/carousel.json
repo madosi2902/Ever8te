@@ -1,20 +1,50 @@
 {
  "common": {
   "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
-  "title": "Black Friday",
+  "eyebrow": "Solange Vorrat reicht",
+  "title": "Top-Deals",
   "cta": "Jetzt sichern",
-  "code": "BLACK10",
-  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr."
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
  },
  "slides": [
-  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
-    "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
-    "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
-  { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+  {
+   "image": "img/product-1.png",
+   "cardBg": "#ffffff",
+   "badge": "-35%",
+   "brand": "Head · Tennisschläger",
+   "name": "Instinct MP<br>2025",
+   "oldLabel": "UVP 160,00 €",
+   "price": 103.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-2.png",
+   "cardBg": "#ffffff",
+   "badge": "-26%",
+   "brand": "Head · Kinderschläger",
+   "name": "Novak 23<br>(2024)",
+   "oldLabel": "UVP 35,00 €",
+   "price": 25.99,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-3.png",
+   "cardBg": "#ffffff",
+   "badge": "-17%",
+   "brand": "Solinco · 200-m-Rolle",
+   "name": "Tour Bite<br>1.25 mm",
+   "oldLabel": "UVP 145,00 €",
+   "price": 119.9,
+   "stock": "Nur noch 1 Stück verfügbar"
+  },
+  {
+   "image": "img/product-4.png",
+   "cardBg": "#ffffff",
+   "badge": "-13%",
+   "brand": "Tourna · Bleiband",
+   "name": "Lead Tape<br>20 g",
+   "oldLabel": "UVP 9,50 €",
+   "price": 8.29
+  }
  ]
 }
