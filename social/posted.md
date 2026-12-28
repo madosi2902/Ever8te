@@ -12,7 +12,7 @@
 |---|---|---|---|
 | Lern-Clip | 23_bandeja (am 23.12. freigegeben, vor dem Einplanen neuen Termin bestätigen lassen; neu bauen + hochladen) | nächster Mittwoch | siehe captions.md |
 | Fun-Clip | 24_hallevssommer (am 25.12. freigegeben, nicht gepostet; am 27.12.2026 neu gebaut und geprüft, Upload erneut blockiert; Termin neu bestätigen lassen) | nächster Fun-Clip-Tag | siehe captions.md |
-| Karussell | k11_matchtiebreak (neu bauen + hochladen; am 26.12.2026 gebaut und geprüft, Upload erneut blockiert) | nächster Karussell-Tag | siehe captions.md |
+| Karussell | k11_matchtiebreak (neu bauen + hochladen; am 26.12. und 28.12.2026 gebaut und geprüft, Upload erneut blockiert) | nächster Karussell-Tag | siehe captions.md |
 
 ## Bisherige Clips
 
@@ -55,3 +55,4 @@
 | 25.12.2026 | 24_hallevssommer (Caption siehe captions.md) | Instagram Reel + Story, TikTok | freigegeben durch Nutzer für 25.12.2026 14:00, noch NICHT eingeplant; Upload blockiert: Netlify-Deploy fehlgeschlagen (Guthaben des Kontos aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; noch keine Buffer-Entwürfe, Clip per Datei an den Nutzer geschickt | – |
 | 26.12.2026 | k11_matchtiebreak (Karussell, 8 Folien + Story; Caption siehe captions.md) | Instagram Karussell + Story, TikTok (Foto-Post) | wartet auf Freigabe, bleibt in Warteschlange; Upload erneut blockiert: Netlify-Deploy übersprungen (Guthaben aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; keine Buffer-Entwürfe. Alternative für heute angeboten: k09_aufwaermen (Entwürfe vom 19.12. liegen noch in Buffer, Medien online) | – |
 | 27.12.2026 | 24_hallevssommer (Caption siehe captions.md) | Instagram Reel + Story, TikTok | wartet auf Freigabe, bleibt in Warteschlange; Upload erneut blockiert: Netlify-Deploy übersprungen (Guthaben des Kontos aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; keine Buffer-Entwürfe, Clip per Datei an den Nutzer geschickt | – |
+| 28.12.2026 | k11_matchtiebreak (Karussell, 8 Folien + Story; Caption siehe captions.md) | Instagram Karussell + Story, TikTok (Foto-Post) | wartet auf Freigabe, bleibt in Warteschlange; Upload erneut blockiert: Netlify-Deploy übersprungen (Guthaben des Kontos aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; keine Buffer-Entwürfe, Folien per Datei an den Nutzer geschickt. Alternative für heute angeboten: k09_aufwaermen (Entwürfe vom 19.12. in Buffer, Medien online geprüft) | – |
