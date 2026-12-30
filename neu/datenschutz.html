@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz — Gäuboden Padel</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E3B40">
+<link rel="icon" href="data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23212121'/%3E%3Cg fill='none' stroke='%23F4E4D4' stroke-width='7.5'%3E%3Crect x='33.5' y='25.5' width='33' height='49'/%3E%3Cpath d='M33.5 40.5h33M50 40.5v34'/%3E%3C/g%3E%3Ccircle cx='59' cy='33' r='4.6' fill='%23C3D94A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --court:#0E3B40;      /* Kunstrasen im Schatten */
+    --court-dp:#0A2C30;   /* tiefer, für Kanten */
+    --sand:#EFE4CE;       /* Quarzsand, mit dem der Court abgestreut wird */
+    --sand-2:#E3D5B9;
+    --brick:#C1502C;      /* einzige Signalfarbe */
+    --brick-lt:#D96A44;
+    --chalk:#F7F3EA;
+    --ash:#9FB6B3;        /* gedämpfter Text auf Teal */
+    --ash-dk:#5E6B63;     /* gedämpfter Text auf Sand */
+    --ball:#C3D94A;      /* Ballgrün aus dem Logo */
+    --rule:rgba(239,228,206,.22);
+    --rule-dk:rgba(14,59,64,.2);
+  }
+  *{box-sizing:border-box}
+  html{
+    -webkit-text-size-adjust:100%;background:var(--court);
+    color-scheme:dark;scroll-behavior:smooth;
+  }
+  html:focus-within{scroll-padding-top:78px}
+  body{
+    margin:0;background:var(--court);color:var(--sand);
+    font-family:"Instrument Sans",system-ui,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:660px;margin:0 auto;padding:0 20px}
+
+  h1,h2,h3,.dsp{
+    font-family:"Bricolage Grotesque",system-ui,sans-serif;
+    font-weight:800;letter-spacing:-.035em;line-height:.94;
+    font-variation-settings:"opsz" 60;
+  }
+  p{margin:0 0 16px}
+  a{color:inherit}
+  :focus-visible{outline:2.5px solid var(--brick-lt);outline-offset:3px}
+
+  /* ---- Kopf ---- */
+  header{
+    position:sticky;top:0;z-index:50;background:var(--court-dp);
+    border-bottom:1px solid var(--rule);
+  }
+  .bar{display:flex;align-items:center;gap:13px;padding:11px 0}
+  .glyph{width:21px;height:31px;flex:none}
+  .name{line-height:1.02}
+  .name b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:18px;letter-spacing:-.03em}
+  .name i{display:block;font-style:normal;font-size:12.5px;color:var(--ash);font-weight:500}
+  .bar a.jump{
+    margin-left:auto;background:var(--brick);color:var(--chalk);
+    text-decoration:none;font-weight:600;font-size:14.5px;
+    padding:9px 15px;border-radius:3px;
+  }
+  .bar a.jump:hover{background:var(--brick-lt)}
+
+  /* ---- Hero ---- */
+  .hero{padding:52px 0 8px;position:relative}
+  .hero::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--rule);
+  }
+  .place{font-size:15px;color:var(--ash);margin:0 0 26px;font-weight:500}
+  h1{font-size:clamp(44px,13vw,74px);margin:0 0 22px;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--brick-lt)}
+  .intro{font-size:19px;line-height:1.5;color:var(--chalk);max-width:27em;margin:0 0 28px}
+  .when{
+    font-size:15px;color:var(--ash);margin:0 0 34px;padding-left:16px;
+    border-left:3px solid var(--brick);
+  }
+  .when b{color:var(--sand);font-weight:600}
+
+  /* Logo-Lockup */
+  .lockup{width:214px;height:auto;margin:0 0 30px;display:block}
+  @media (max-width:420px){.lockup{width:170px;margin-bottom:24px}}
+
+  /* Baustart-Statuszeile */
+  .go{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;
+    margin:0 0 20px;padding:13px 16px;
+    background:var(--court-dp);border-left:3px solid var(--ball);
+  }
+  .go b{
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+    letter-spacing:-.02em;font-size:21px;color:var(--chalk);
+  }
+  .go i{font-style:normal;font-size:14.5px;color:var(--ash)}
+  .go em{font-style:normal;color:var(--ball);font-weight:600}
+
+  /* ---- Anmeldung: heller Block im dunklen Feld ---- */
+  .join{background:var(--sand);color:var(--court);padding:28px 22px 24px;margin:0 0 4px}
+  .join h2{font-size:29px;margin:0 0 8px;letter-spacing:-.03em}
+  .join .why{font-size:15.5px;color:var(--ash-dk);margin:0 0 22px;max-width:30em}
+  .f{margin-bottom:14px}
+  label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  label .opt{font-weight:400;color:var(--ash-dk)}
+  input[type=text],input[type=email]{
+    width:100%;padding:14px;font:inherit;font-size:16px;
+    background:var(--chalk);color:var(--court);
+    border:1.5px solid rgba(14,59,64,.3);border-radius:3px;
+  }
+  input[type=text]:focus,input[type=email]:focus{border-color:var(--court)}
+  input::placeholder{color:#93A09B}
+  .ok{display:flex;gap:11px;align-items:flex-start;margin:18px 0 20px;cursor:pointer}
+  .ok input{margin:3px 0 0;width:19px;height:19px;flex:none;accent-color:var(--brick)}
+  .ok span{font-size:13.5px;line-height:1.5;color:var(--ash-dk)}
+  .ok a{color:var(--brick)}
+  button{
+    width:100%;background:var(--brick);color:var(--chalk);border:0;border-radius:3px;
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:19px;
+    letter-spacing:-.02em;padding:16px;cursor:pointer;
+  }
+  button:hover{background:var(--brick-lt)}
+  button[disabled]{opacity:.6;cursor:default}
+  .fine{font-size:13px;color:var(--ash-dk);margin:12px 0 0}
+  .hp{position:absolute;left:-9999px}
+  .sent-msg{display:none;font-size:16px;color:var(--court);border-left:3px solid var(--brick);padding-left:16px}
+  .sent-msg.on{display:block}
+  .join.sent form{display:none}
+  .bad{display:none;color:#9A3A1C;font-size:14px;margin-top:12px;font-weight:500}
+  .bad.on{display:block}
+
+  /* ---- Abschnitte ---- */
+  .band{padding:56px 0;background:var(--court)}
+  .band.sand{background:var(--sand);color:var(--court)}
+  .band.deep{background:var(--court-dp)}
+  h2.hd{font-size:clamp(30px,8.5vw,42px);margin:0 0 18px;text-wrap:balance}
+  .sand .dim{color:var(--ash-dk)}
+  .dim{color:var(--ash)}
+
+  /* Foto randlos */
+  .shot{margin:0;background:var(--court-dp)}
+  .shot img{width:100%;height:auto;display:block}
+  .shot figcaption{font-size:13.5px;color:var(--ash);padding:12px 20px 0;max-width:660px;margin:0 auto}
+
+  .pair{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1.5px solid var(--rule-dk)}
+  .pair div{flex:1 1 190px}
+  .pair b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px;letter-spacing:-.02em}
+  .pair span{font-size:14.5px;color:var(--ash-dk)}
+
+  /* Planung: Aufschlaglinien-Motiv als Trenner */
+  dl{margin:26px 0 0}
+  dt{
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;
+    letter-spacing:-.02em;padding-top:17px;border-top:1.5px solid var(--rule);
+    display:flex;align-items:center;gap:10px;
+  }
+  dt::before{content:"";width:10px;height:1.5px;background:var(--brick-lt);flex:none}
+  dd{margin:5px 0 17px 20px;color:var(--ash);font-size:16px}
+  .caveat{
+    margin-top:24px;font-size:14.5px;color:var(--ash);
+    border:1.5px solid var(--rule);padding:15px 16px;
+  }
+
+  /* Platzskizze */
+  .sketch{margin:26px 0 0}
+  .sketch figcaption{font-size:13.5px;color:var(--ash);margin-top:12px}
+
+  /* FAQ */
+  details{border-top:1.5px solid var(--rule);padding:17px 0}
+  details:last-of-type{border-bottom:1.5px solid var(--rule)}
+  summary{
+    cursor:pointer;list-style:none;font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:700;font-size:19px;letter-spacing:-.02em;
+    display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--brick-lt);font-weight:700;flex:none}
+  details[open] summary::after{content:"–"}
+  details p{margin:13px 0 0;color:var(--ash);font-size:16px}
+
+  footer{background:var(--court-dp);padding:40px 0 46px;font-size:14.5px;color:var(--ash)}
+  .fmark{display:flex;align-items:center;gap:13px}
+  .fmark svg{width:21px;height:31px;flex:none}
+  .legal{font-size:14px;line-height:1.6}
+  .legal h1{font-size:clamp(30px,8vw,40px);margin:0 0 8px}
+  .legal h2{font-size:21px;margin:30px 0 8px}
+  .legal p,.legal li{color:var(--ash);margin:0 0 12px}
+  .legal ul{padding-left:20px;margin:0 0 12px}
+  .legal a{color:var(--sand)}
+  .legal .back{display:inline-block;margin:0 0 26px;font-weight:600;color:var(--sand);text-decoration:none;border-bottom:1px solid var(--brick)}
+  .legal .meta{color:var(--ash);font-size:13px}
+  footer .links{display:flex;gap:20px;flex-wrap:wrap;margin:18px 0 20px;padding-top:18px;border-top:1px solid var(--rule)}
+  footer a{font-weight:600;color:var(--sand);text-decoration:none;border-bottom:1px solid var(--brick)}
+  .todo{border-bottom:1px dashed var(--brick-lt)!important;color:var(--brick-lt)!important}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <svg class="glyph" viewBox="0 0 180 265" fill="none" stroke="#EFE4CE" stroke-width="20" aria-hidden="true"><rect x="10" y="10" width="160" height="245"/><path d="M10 88h160M90 88v167"/><circle cx="120" cy="49" r="15" fill="#C3D94A" stroke="none"/></svg>
+    <span class="name"><b>Gäuboden Padel</b><i>Straubing</i></span>
+  </div>
+</header>
+<div class="band">
+  <div class="wrap legal">
+    <a class="back" href="index.html">← Zurück zur Startseite</a>
+
+    <h1>Datenschutzerklärung</h1>
+    <p class="meta">Stand: Dezember 2026</p>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:</p>
+    <p>Schießl &amp; Sieber GbR<br>
+    Ittlinger Str. 39<br>
+    94315 Straubing<br>
+    Telefon: 09421 186130<br>
+    E-Mail: <a href="mailto:tennisbase@schiessl-sieber.de">tennisbase@schiessl-sieber.de</a></p>
+
+    <h2>2. Newsletter (früher Interessenten-Liste)</h2>
+    <p>Wenn du dich für unsere Neuigkeiten einträgst, verarbeiten wir die von dir angegebenen Daten: deinen Vornamen (freiwillig), deine E-Mail-Adresse sowie den Zeitpunkt der Eintragung.</p>
+    <p><b>Zweck:</b> Wir informieren dich per E-Mail über Neuigkeiten von Gäuboden Padel, zum Beispiel Events, Kurse und Angebote. Hast du dich vor der Eröffnung eingetragen, gilt der damals genannte Zweck: Informationen über den Fortschritt des Projekts, den Eröffnungstermin, Preise und die ersten Kurse.</p>
+    <p><b>Rechtsgrundlage:</b> Deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO.</p>
+    <p><b>Widerruf:</b> Du kannst deine Einwilligung jederzeit formlos widerrufen — eine E-Mail an uns genügt, oder du nutzt den Abmeldelink in jeder Nachricht. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.</p>
+    <p><b>Speicherdauer:</b> Wir speichern deine Daten, bis du dich abmeldest oder der Zweck entfällt. Einträge aus der Zeit vor der Eröffnung löschen wir spätestens zwölf Monate nach Eröffnung der Anlage.</p>
+    <p><b>Empfänger:</b> Eine Weitergabe an Dritte zu Werbezwecken findet nicht statt. Die technische Verarbeitung erfolgt bei unserem Hosting-Dienstleister (siehe Punkt 3).</p>
+
+    <h2>2a. Gutscheinbestellung</h2>
+    <p>Wenn du über unser Formular einen Gutschein bestellst, verarbeiten wir deinen Namen, deine E-Mail-Adresse, optional deine Telefonnummer, die Gutscheindaten (Wert, Anzahl, „Für“ und „Von“), sowie deine Nachricht.</p>
+    <p><b>Zweck:</b> Abwicklung deiner Bestellung, Zusendung der Zahlungsinformationen und des Gutscheins sowie Verwaltung der Gutscheinnummern, damit jeder Gutschein nur einmal eingelöst wird.</p>
+    <p><b>Rechtsgrundlage:</b> Vertragserfüllung nach Art. 6 Abs. 1 lit. b DSGVO; für die Aufbewahrung steuerlich relevanter Unterlagen Art. 6 Abs. 1 lit. c DSGVO.</p>
+    <p><b>Einlösung:</b> Zur Einlösung sendest du uns die Gutscheinnummer und die E-Mail-Adresse deines Playtomic-Kontos. Diese nutzen wir, um den Gutscheinwert deinem Guthaben bei Playtomic gutzuschreiben.</p>
+    <p><b>Speicherdauer:</b> Bis zur vollständigen Einlösung bzw. dem Ablauf des Gutscheins; Buchungsbelege bewahren wir gemäß den gesetzlichen Aufbewahrungsfristen (bis zu zehn Jahre) auf.</p>
+    <p><b>Bezahlung mit PayPal:</b> Wählst du PayPal, wirst du nach dem Absenden zu PayPal weitergeleitet. Dabei werden Betrag, Bestellnummer und Artikelbezeichnung an PayPal übermittelt; deine Zahlungsdaten gibst du direkt bei PayPal ein. Anbieter ist die PayPal (Europe) S.à r.l. et Cie, S.C.A., 22–24 Boulevard Royal, 2449 Luxemburg. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Es gilt zusätzlich die Datenschutzerklärung von PayPal: <a href="https://www.paypal.com/de/legalhub/privacy-full">paypal.com/de/legalhub/privacy-full</a>.</p>
+
+    <h2>2b. Platzbuchung über Playtomic</h2>
+    <p>Die Buchung unserer Courts erfolgt ausschließlich über die Plattform Playtomic (Playtomic S.L., Spanien). Wenn du über Playtomic buchst, gelten zusätzlich die Datenschutzbestimmungen von Playtomic. Wir erhalten von Playtomic die für die Buchung nötigen Daten (z. B. Name, E-Mail-Adresse, gebuchter Termin, Zahlungsstatus), um die Buchung, dein Guthaben und den Zugang zur Anlage zu verwalten (Art. 6 Abs. 1 lit. b DSGVO). Unsere Website selbst bindet Playtomic nur per Link ein; beim Klick auf einen Link wechselst du auf die Seite von Playtomic.</p>
+
+    <h2>2c. Instagram-Beiträge</h2>
+    <p>Auf der Startseite kannst du unsere aktuellen Instagram-Beiträge anzeigen lassen. Sie werden erst geladen, wenn du auf „Aktuelle Beiträge hier anzeigen“ klickst. Dann stellt dein Browser eine Verbindung zu Instagram her (Meta Platforms Ireland Limited, Dublin, Irland). Dabei werden unter anderem deine IP-Adresse und Browserdaten übertragen, und Instagram kann Cookies setzen. Eine Übermittlung in die USA ist möglich.</p>
+    <p><b>Rechtsgrundlage:</b> Deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG. Deine Auswahl speichern wir nur in deinem Browser. Mit „Instagram-Beiträge ausblenden“ widerrufst du sie für die Zukunft.</p>
+
+    <h2>2d. Links zu Instagram und WhatsApp</h2>
+    <p>Die übrigen Verweise auf Instagram und auf unsere WhatsApp-Gruppe sind einfache Links. Daten werden erst übertragen, wenn du sie anklickst. In der WhatsApp-Gruppe können die anderen Mitglieder deine Telefonnummer und deinen Profilnamen sehen.</p>
+
+    <h2>3. Hosting und Formularverarbeitung</h2>
+    <p>Diese Website wird bei Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, USA, gehostet. Beim Aufruf der Seite verarbeitet der Anbieter technisch notwendige Zugriffsdaten (unter anderem IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge, Browsertyp). Diese Verarbeitung ist für den sicheren und stabilen Betrieb der Website erforderlich.</p>
+    <p><b>Rechtsgrundlage:</b> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren Betrieb) sowie § 25 Abs. 2 Nr. 2 TDDDG.</p>
+    <p>Die über das Formular übermittelten Daten werden ebenfalls dort verarbeitet und gespeichert. Dabei können Daten in die USA übermittelt werden. Die Übermittlung erfolgt auf Grundlage der EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO) bzw. des EU-US Data Privacy Framework.</p>
+
+    <h2>4. Schriftarten</h2>
+    <p>Diese Website lädt Schriftarten von Google Fonts (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Beim Aufruf der Seite wird dabei deine IP-Adresse an Google übertragen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer einheitlichen Darstellung). Eine Übermittlung in die USA kann dabei nicht ausgeschlossen werden.</p>
+
+    <h2>5. Cookies und Analyse</h2>
+    <p>Diese Website setzt selbst keine Cookies, verwendet keine Analyse- oder Tracking-Werkzeuge und bindet keine Werbenetzwerke ein. Lädst du die Instagram-Beiträge, kann Instagram Cookies setzen (siehe Punkt 2c).</p>
+
+    <h2>6. Deine Rechte</h2>
+    <p>Du hast nach der DSGVO folgende Rechte:</p>
+    <ul>
+      <li>Auskunft über die zu deiner Person gespeicherten Daten (Art. 15)</li>
+      <li>Berichtigung unrichtiger Daten (Art. 16)</li>
+      <li>Löschung (Art. 17)</li>
+      <li>Einschränkung der Verarbeitung (Art. 18)</li>
+      <li>Datenübertragbarkeit (Art. 20)</li>
+      <li>Widerspruch gegen die Verarbeitung (Art. 21)</li>
+      <li>Widerruf einer erteilten Einwilligung (Art. 7 Abs. 3)</li>
+    </ul>
+    <p>Wende dich dafür einfach an die oben genannte E-Mail-Adresse.</p>
+
+    <h2>7. Beschwerderecht</h2>
+    <p>Du hast das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 27, 91522 Ansbach.</p>
+
+    <h2>8. Änderungen</h2>
+    <p>Wir passen diese Datenschutzerklärung an, sobald sich die Verarbeitung ändert — etwa wenn die Online-Buchung oder ein Newsletter-Dienst dazukommt.</p>
+
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="links" style="border:0;padding:0;margin:0">
+      <a href="index.html">Start</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
