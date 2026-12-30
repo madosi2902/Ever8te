@@ -10,7 +10,6 @@
 
 | Format | Inhalt | Für | Caption |
 |---|---|---|---|
-| Lern-Clip | 23_bandeja (am 23.12. freigegeben, vor dem Einplanen neuen Termin bestätigen lassen; neu bauen + hochladen) | nächster Mittwoch | siehe captions.md |
 | Karussell | k11_matchtiebreak (neu bauen + hochladen; am 26.12. und 28.12.2026 gebaut und geprüft, Upload erneut blockiert) | nächster Karussell-Tag | siehe captions.md |
 
 ## Bisherige Clips
@@ -56,3 +55,4 @@
 | 27.12.2026 | 24_hallevssommer (Caption siehe captions.md) | Instagram Reel + Story, TikTok | wartet auf Freigabe, bleibt in Warteschlange; Upload erneut blockiert: Netlify-Deploy übersprungen (Guthaben des Kontos aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; keine Buffer-Entwürfe, Clip per Datei an den Nutzer geschickt | – |
 | 28.12.2026 | k11_matchtiebreak (Karussell, 8 Folien + Story; Caption siehe captions.md) | Instagram Karussell + Story, TikTok (Foto-Post) | wartet auf Freigabe, bleibt in Warteschlange; Upload erneut blockiert: Netlify-Deploy übersprungen (Guthaben des Kontos aufgebraucht), Buffer `upload_asset` verlangt neue Connector-Berechtigungen; keine Buffer-Entwürfe, Folien per Datei an den Nutzer geschickt. Alternative für heute angeboten: k09_aufwaermen (Entwürfe vom 19.12. in Buffer, Medien online geprüft) | – |
 | 29.12.2026 | 24_hallevssommer (Caption siehe captions.md) | Instagram Reel + Story, TikTok | eingeplant 29.12.2026 14:00 (Freigabe durch Nutzer); Netlify-Upload funktioniert wieder (Video online, 200 geprüft), Posts mit Video-URL angelegt (`upload_asset` verlangt weiterhin neue Connector-Berechtigungen) | Reel `6b335f98f01cea63a0e102eb`, Story `6b335f9913c76ae0622936b0`, TikTok `6b335f99540cfa94438bd088` |
+| 30.12.2026 | 23_bandeja (Lern-Clip, Padel; Caption siehe captions.md) | Instagram Reel + Story, TikTok | wartet auf Freigabe (aus Warteschlange, neu gebaut und hochgeladen, 200 geprüft; `upload_asset` verlangt weiterhin neue Connector-Berechtigungen, Posts mit Video-URL angelegt) | Reel `6b34b10d83506ddadd23f36c`, Story `6b34b10d929979eff7a80761`, TikTok `6b34b10e57756705bfa62d48` |
