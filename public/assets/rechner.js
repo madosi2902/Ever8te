@@ -7,7 +7,7 @@
   function val(name){var c=f.querySelector('input[name="'+name+'"]:checked');return c?parseFloat(c.value):0}
   function num(v,d){return (Math.round(v*Math.pow(10,d||0))/Math.pow(10,d||0)).toString().replace('.',',')}
   function eur(v){return v.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'}
-  function rate(n){return n>=6?.18:n>=3?.12:n>=2?.07:0}
+  function rate(n){return n>=6?.15:n>=2?.1:0} // wie die automatischen Rabatte im Shop
   function price(n){var unit=Math.round(base*(1-rate(n))*100)/100;return Math.round(unit*n*100)/100}
   function plural(n,one,many){return n===1?one:many}
 
@@ -36,16 +36,16 @@
     $('r-beutel').textContent=bags+' '+plural(bags,'Beutel','Beutel');
     $('r-for').textContent=' für '+weeks+' Wochen'+(players>1?', '+players+' Spieler':'');
     $('r-preis').textContent=eur(total);
-    $('r-preis-sub').textContent=(r?'statt '+eur(full)+', '+Math.round(r*100)+' % Mengenrabatt, ':'')+'inkl. MwSt., zzgl. Versand';
+    $('r-preis-sub').textContent=(r?'statt '+eur(full)+', '+Math.round(r*100)+' % Mengenrabatt, ':'')+'inkl. MwSt., Versand in DE gratis';
 
-    // Hinweis auf die nächste Rabattstufe oder den Gratis-Versand
+    // Hinweis auf das Match-Set mit Flasche oder die nächste Rabattstufe
     var nudge=$('r-nudge'),msg='';
-    var next=bags<2?2:bags<3?3:bags<6?6:0;
-    if(next&&next-bags<=2){
+    var next=bags<2?2:bags<6?6:0;
+    if(bags===2||bags===3){
+      msg='Tipp: 3 Beutel mit EVER8TE Trinkflasche gratis gibt es für 67,20 €. <a href="/#sets">Zum Match-Set</a>.';
+    }else if(next&&next-bags<=2){
       var extra=price(next)-total;
       msg='Tipp: Mit '+next+' Beuteln zahlst du nur '+eur(extra)+' mehr und bekommst '+Math.round(rate(next)*100)+' % Rabatt auf alle Beutel.';
-    }else if(total<100&&price(bags+1)>=100){
-      msg='Tipp: Mit '+(bags+1)+' Beuteln ist der Versand gratis.';
     }
     if(bags>=20){msg='Größere Menge für Verein, Center oder Shop? <a href="/partner">Frag ein Angebot an</a>.'}
     nudge.innerHTML=msg;nudge.hidden=!msg;

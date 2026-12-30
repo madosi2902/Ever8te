@@ -56,12 +56,12 @@ window.E8inf=function(root){
   var base=parseFloat(pk.dataset.base),q=1,MAX=20;
   var qo=document.getElementById('qty'),tot=document.getElementById('tot'),sub=document.getElementById('totSub'),btn=document.getElementById('cartBtn'),lab=document.getElementById('cartLabel');
   var tiers=pk.querySelectorAll('.tier');
-  function rate(n){return n>=6?.18:n>=3?.12:n>=2?.07:0}
+  function rate(n){return n>=6?.15:n>=2?.1:0} // wie die automatischen Rabatte im Shop
   function eur(v){return v.toFixed(2).replace('.',',')+' €'}
   function render(){
     var unit=Math.round(base*(1-rate(q))*100)/100,t=Math.round(unit*q*100)/100;
     qo.textContent=q;tot.textContent=eur(t);
-    sub.textContent=(rate(q)?'statt '+eur(base*q)+', ':'')+eur(t/(q*.5)).replace(' €',' €/kg')+', inkl. MwSt., zzgl. Versand';
+    sub.textContent=(rate(q)?'statt '+eur(base*q)+', ':'')+eur(t/(q*.5)).replace(' €',' €/kg')+', inkl. MwSt., Versand in DE gratis';
     lab.textContent='In den Warenkorb · '+eur(t);
     btn.href=pk.dataset.cart+q+pk.dataset.utm;
     tiers.forEach(function(b){var m=+b.dataset.qty,nx=m==1?2:m==2?3:m==3?6:99;b.setAttribute('aria-pressed',q>=m&&q<nx?'true':'false')});

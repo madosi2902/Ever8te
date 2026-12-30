@@ -80,7 +80,7 @@
   // Story-Zeilen
   ScrollTrigger.create({trigger:'.story h2',start:'top 85%',once:true,onEnter:function(){
     gsap.from('.story h2 span',{xPercent:40,skewX:18,duration:.7,stagger:.12,ease:'expo.out'});
-    gsap.from('.facts li',{scale:0,duration:.4,stagger:.06,delay:.4,ease:'back.out(2)'});
+    gsap.from('.story .facts li',{scale:0,duration:.4,stagger:.06,delay:.4,ease:'back.out(2)'});
   }});
 
   // Kaufbereich: Linie und Beutel
