@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum — Gäuboden Padel</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E3B40">
+<link rel="icon" href="data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23212121'/%3E%3Cg fill='none' stroke='%23F4E4D4' stroke-width='7.5'%3E%3Crect x='33.5' y='25.5' width='33' height='49'/%3E%3Cpath d='M33.5 40.5h33M50 40.5v34'/%3E%3C/g%3E%3Ccircle cx='59' cy='33' r='4.6' fill='%23C3D94A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --court:#0E3B40;      /* Kunstrasen im Schatten */
+    --court-dp:#0A2C30;   /* tiefer, für Kanten */
+    --sand:#EFE4CE;       /* Quarzsand, mit dem der Court abgestreut wird */
+    --sand-2:#E3D5B9;
+    --brick:#C1502C;      /* einzige Signalfarbe */
+    --brick-lt:#D96A44;
+    --chalk:#F7F3EA;
+    --ash:#9FB6B3;        /* gedämpfter Text auf Teal */
+    --ash-dk:#5E6B63;     /* gedämpfter Text auf Sand */
+    --ball:#C3D94A;      /* Ballgrün aus dem Logo */
+    --rule:rgba(239,228,206,.22);
+    --rule-dk:rgba(14,59,64,.2);
+  }
+  *{box-sizing:border-box}
+  html{
+    -webkit-text-size-adjust:100%;background:var(--court);
+    color-scheme:dark;scroll-behavior:smooth;
+  }
+  html:focus-within{scroll-padding-top:78px}
+  body{
+    margin:0;background:var(--court);color:var(--sand);
+    font-family:"Instrument Sans",system-ui,sans-serif;
+    font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:660px;margin:0 auto;padding:0 20px}
+
+  h1,h2,h3,.dsp{
+    font-family:"Bricolage Grotesque",system-ui,sans-serif;
+    font-weight:800;letter-spacing:-.035em;line-height:.94;
+    font-variation-settings:"opsz" 60;
+  }
+  p{margin:0 0 16px}
+  a{color:inherit}
+  :focus-visible{outline:2.5px solid var(--brick-lt);outline-offset:3px}
+
+  /* ---- Kopf ---- */
+  header{
+    position:sticky;top:0;z-index:50;background:var(--court-dp);
+    border-bottom:1px solid var(--rule);
+  }
+  .bar{display:flex;align-items:center;gap:13px;padding:11px 0}
+  .glyph{width:21px;height:31px;flex:none}
+  .name{line-height:1.02}
+  .name b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:18px;letter-spacing:-.03em}
+  .name i{display:block;font-style:normal;font-size:12.5px;color:var(--ash);font-weight:500}
+  .bar a.jump{
+    margin-left:auto;background:var(--brick);color:var(--chalk);
+    text-decoration:none;font-weight:600;font-size:14.5px;
+    padding:9px 15px;border-radius:3px;
+  }
+  .bar a.jump:hover{background:var(--brick-lt)}
+
+  /* ---- Hero ---- */
+  .hero{padding:52px 0 8px;position:relative}
+  .hero::before{
+    content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--rule);
+  }
+  .place{font-size:15px;color:var(--ash);margin:0 0 26px;font-weight:500}
+  h1{font-size:clamp(44px,13vw,74px);margin:0 0 22px;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--brick-lt)}
+  .intro{font-size:19px;line-height:1.5;color:var(--chalk);max-width:27em;margin:0 0 28px}
+  .when{
+    font-size:15px;color:var(--ash);margin:0 0 34px;padding-left:16px;
+    border-left:3px solid var(--brick);
+  }
+  .when b{color:var(--sand);font-weight:600}
+
+  /* Logo-Lockup */
+  .lockup{width:214px;height:auto;margin:0 0 30px;display:block}
+  @media (max-width:420px){.lockup{width:170px;margin-bottom:24px}}
+
+  /* Baustart-Statuszeile */
+  .go{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;
+    margin:0 0 20px;padding:13px 16px;
+    background:var(--court-dp);border-left:3px solid var(--ball);
+  }
+  .go b{
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+    letter-spacing:-.02em;font-size:21px;color:var(--chalk);
+  }
+  .go i{font-style:normal;font-size:14.5px;color:var(--ash)}
+  .go em{font-style:normal;color:var(--ball);font-weight:600}
+
+  /* ---- Anmeldung: heller Block im dunklen Feld ---- */
+  .join{background:var(--sand);color:var(--court);padding:28px 22px 24px;margin:0 0 4px}
+  .join h2{font-size:29px;margin:0 0 8px;letter-spacing:-.03em}
+  .join .why{font-size:15.5px;color:var(--ash-dk);margin:0 0 22px;max-width:30em}
+  .f{margin-bottom:14px}
+  label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  label .opt{font-weight:400;color:var(--ash-dk)}
+  input[type=text],input[type=email]{
+    width:100%;padding:14px;font:inherit;font-size:16px;
+    background:var(--chalk);color:var(--court);
+    border:1.5px solid rgba(14,59,64,.3);border-radius:3px;
+  }
+  input[type=text]:focus,input[type=email]:focus{border-color:var(--court)}
+  input::placeholder{color:#93A09B}
+  .ok{display:flex;gap:11px;align-items:flex-start;margin:18px 0 20px;cursor:pointer}
+  .ok input{margin:3px 0 0;width:19px;height:19px;flex:none;accent-color:var(--brick)}
+  .ok span{font-size:13.5px;line-height:1.5;color:var(--ash-dk)}
+  .ok a{color:var(--brick)}
+  button{
+    width:100%;background:var(--brick);color:var(--chalk);border:0;border-radius:3px;
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:19px;
+    letter-spacing:-.02em;padding:16px;cursor:pointer;
+  }
+  button:hover{background:var(--brick-lt)}
+  button[disabled]{opacity:.6;cursor:default}
+  .fine{font-size:13px;color:var(--ash-dk);margin:12px 0 0}
+  .hp{position:absolute;left:-9999px}
+  .sent-msg{display:none;font-size:16px;color:var(--court);border-left:3px solid var(--brick);padding-left:16px}
+  .sent-msg.on{display:block}
+  .join.sent form{display:none}
+  .bad{display:none;color:#9A3A1C;font-size:14px;margin-top:12px;font-weight:500}
+  .bad.on{display:block}
+
+  /* ---- Abschnitte ---- */
+  .band{padding:56px 0;background:var(--court)}
+  .band.sand{background:var(--sand);color:var(--court)}
+  .band.deep{background:var(--court-dp)}
+  h2.hd{font-size:clamp(30px,8.5vw,42px);margin:0 0 18px;text-wrap:balance}
+  .sand .dim{color:var(--ash-dk)}
+  .dim{color:var(--ash)}
+
+  /* Foto randlos */
+  .shot{margin:0;background:var(--court-dp)}
+  .shot img{width:100%;height:auto;display:block}
+  .shot figcaption{font-size:13.5px;color:var(--ash);padding:12px 20px 0;max-width:660px;margin:0 auto}
+
+  .pair{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:20px;border-top:1.5px solid var(--rule-dk)}
+  .pair div{flex:1 1 190px}
+  .pair b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px;letter-spacing:-.02em}
+  .pair span{font-size:14.5px;color:var(--ash-dk)}
+
+  /* Planung: Aufschlaglinien-Motiv als Trenner */
+  dl{margin:26px 0 0}
+  dt{
+    font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;
+    letter-spacing:-.02em;padding-top:17px;border-top:1.5px solid var(--rule);
+    display:flex;align-items:center;gap:10px;
+  }
+  dt::before{content:"";width:10px;height:1.5px;background:var(--brick-lt);flex:none}
+  dd{margin:5px 0 17px 20px;color:var(--ash);font-size:16px}
+  .caveat{
+    margin-top:24px;font-size:14.5px;color:var(--ash);
+    border:1.5px solid var(--rule);padding:15px 16px;
+  }
+
+  /* Platzskizze */
+  .sketch{margin:26px 0 0}
+  .sketch figcaption{font-size:13.5px;color:var(--ash);margin-top:12px}
+
+  /* FAQ */
+  details{border-top:1.5px solid var(--rule);padding:17px 0}
+  details:last-of-type{border-bottom:1.5px solid var(--rule)}
+  summary{
+    cursor:pointer;list-style:none;font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:700;font-size:19px;letter-spacing:-.02em;
+    display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--brick-lt);font-weight:700;flex:none}
+  details[open] summary::after{content:"–"}
+  details p{margin:13px 0 0;color:var(--ash);font-size:16px}
+
+  footer{background:var(--court-dp);padding:40px 0 46px;font-size:14.5px;color:var(--ash)}
+  .fmark{display:flex;align-items:center;gap:13px}
+  .fmark svg{width:21px;height:31px;flex:none}
+  .legal{font-size:14px;line-height:1.6}
+  .legal h1{font-size:clamp(30px,8vw,40px);margin:0 0 8px}
+  .legal h2{font-size:21px;margin:30px 0 8px}
+  .legal p,.legal li{color:var(--ash);margin:0 0 12px}
+  .legal ul{padding-left:20px;margin:0 0 12px}
+  .legal a{color:var(--sand)}
+  .legal .back{display:inline-block;margin:0 0 26px;font-weight:600;color:var(--sand);text-decoration:none;border-bottom:1px solid var(--brick)}
+  .legal .meta{color:var(--ash);font-size:13px}
+  footer .links{display:flex;gap:20px;flex-wrap:wrap;margin:18px 0 20px;padding-top:18px;border-top:1px solid var(--rule)}
+  footer a{font-weight:600;color:var(--sand);text-decoration:none;border-bottom:1px solid var(--brick)}
+  .todo{border-bottom:1px dashed var(--brick-lt)!important;color:var(--brick-lt)!important}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <svg class="glyph" viewBox="0 0 180 265" fill="none" stroke="#EFE4CE" stroke-width="20" aria-hidden="true"><rect x="10" y="10" width="160" height="245"/><path d="M10 88h160M90 88v167"/><circle cx="120" cy="49" r="15" fill="#C3D94A" stroke="none"/></svg>
+    <span class="name"><b>Gäuboden Padel</b><i>Straubing</i></span>
+  </div>
+</header>
+<div class="band">
+  <div class="wrap legal">
+    <a class="back" href="index.html">← Zurück zur Startseite</a>
+
+    <h1>Impressum</h1>
+    <p class="meta">Angaben gemäß § 5 DDG</p>
+
+    <h2>Anbieter</h2>
+    <p>Anna-Maria und Sebastian Schießl GbR<br>
+    Gäuboden Padel<br>
+    Tassilostraße 23a<br>
+    94315 Straubing</p>
+
+    <h2>Vertreten durch</h2>
+    <p>Anna-Maria Schießl und Sebastian Schießl, vertretungsberechtigte Gesellschafter</p>
+
+    <h2>Kontakt</h2>
+    <p>Telefon: <a href="tel:+491701884628">+49 170 1884628</a><br>
+    E-Mail: <a href="mailto:info@straubing-padel.de">info@straubing-padel.de</a></p>
+
+    <h2>Umsatzsteuer-Identifikationsnummer</h2>
+    <p>Gemäß § 27 a Umsatzsteuergesetz: DE464899836</p>
+
+    <h2>Haftung für Inhalte</h2>
+    <p>Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden entsprechender Rechtsverletzungen entfernen wir diese Inhalte umgehend.</p>
+
+    <h2>Haftung für Links</h2>
+    <p>Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Bei Bekanntwerden von Rechtsverletzungen entfernen wir derartige Links umgehend.</p>
+
+    <h2>Urheberrecht</h2>
+    <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.</p>
+
+    <h2>Verbraucherstreitbeilegung</h2>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="links" style="border:0;padding:0;margin:0">
+      <a href="index.html">Start</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
