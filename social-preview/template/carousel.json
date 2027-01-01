@@ -1,20 +1,19 @@
 {
  "common": {
-  "label": "Top-Deals",
-  "eyebrow": "Nur bis Montag, 30.11.",
-  "title": "Black Friday",
+  "label": "Angebote",
+  "eyebrow": "Frohes neues Jahr",
+  "title": "Top-Deals",
   "cta": "Jetzt sichern",
-  "code": "BLACK10",
-  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers. Code BLACK10 gültig bis 30.11.2026, 23:59 Uhr."
+  "legal": "UVP = unverbindliche Preisempfehlung des Herstellers."
  },
  "slides": [
-  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-57%", "brand": "Head · Tennisschläger", "name": "Speed PWR<br>2024",
-    "oldLabel": "UVP 280,00 €", "price": 119.99, "codePrice": 107.99, "stock": "Nur noch 2 Stück verfügbar" },
-  { "image": "img/product-2.png", "cardBg": "#fefefe", "badge": "-44%", "brand": "Luxilon · 220 m Rolle", "name": "Alu Power<br>Rough 1.25",
-    "oldLabel": "UVP 330,00 €", "price": 184.99, "codePrice": 166.49, "stock": "Nur noch 5 Stück verfügbar" },
+  { "image": "img/product-1.png", "cardBg": "#ffffff", "badge": "-43%", "brand": "Head · Hoodie", "name": "SBN Hoodie<br>Limited Ed.",
+    "oldLabel": "UVP 65,00 €", "price": 36.99 },
+  { "image": "img/product-2.png", "cardBg": "#ffffff", "badge": "-40%", "brand": "Tourna · Overgrips", "name": "Grip XL Blau<br>10er-Pack",
+    "oldLabel": "UVP 30,90 €", "price": 18.69 },
   { "image": "img/product-3.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Kinderschläger", "name": "Radical 21<br>4–6 Jahre",
-    "oldLabel": "UVP 40,00 €", "price": 24.99, "codePrice": 22.49, "stock": "Nur noch 3 Stück verfügbar" },
-  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-38%", "brand": "Head · Tennisschuhe", "name": "Sprint Pro<br>3.5",
-    "oldLabel": "UVP 160,00 €", "price": 99.99, "codePrice": 89.99, "stock": "Nur noch 1 Stück verfügbar" }
+    "oldLabel": "UVP 40,00 €", "price": 24.99, "stock": "Nur noch 3 Stück verfügbar" },
+  { "image": "img/product-4.png", "cardBg": "#ffffff", "badge": "-12%", "brand": "Kirschbaum · Saitenset", "name": "Max Power<br>Rough 1.25",
+    "oldLabel": "UVP 13,00 €", "price": 11.49, "stock": "Nur noch 2 Stück verfügbar" }
  ]
 }
