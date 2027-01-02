@@ -134,6 +134,6 @@ Offene Ideen (abhaken, wenn verwendet):
 - [x] K · Aufwärmen in 10 Minuten vor dem Match (Ablauf, ohne Gesundheitsversprechen) (`k09_aufwaermen`, 19.12.2026)
 - [ ] K · Trinken über ein langes Match planen (nur mit Fakten vom Match-Rechner auf ever8te.de)
 - [x] L · Return: Position und erste Bewegung (`19_return`, 16.12.2026)
-- [ ] K · Big Points: Routine zwischen zwei Punkten (Atmen, Saiten, Fokuswort)
+- [x] K · Big Points: Routine zwischen zwei Punkten (Atmen, Saiten, Fokuswort) (`k12_25sekunden`, 02.01.2027)
 - [ ] K · Die ersten 3 Spiele: Den Gegner lesen (Vorhand/Rückhand, Netz, Tempo)
 - [ ] L · Quiz: „Was ist hier falsch?“ (z. B. Fußfehler beim Aufschlag)
